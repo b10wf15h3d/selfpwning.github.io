@@ -72,6 +72,7 @@ h2{font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:cl
 .hero h1{font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:clamp(56px,10vw,108px);line-height:.88;letter-spacing:-.015em}
 .hero h1 span{color:var(--amber)}
 .hero .tag{color:var(--mint);margin-bottom:14px}
+.hero h1 .kicker{display:block;font-family:var(--mono);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);font-weight:700;line-height:1.55;margin-bottom:14px}
 .hero .lede{font-family:var(--sans);font-weight:500;font-size:clamp(19px,2.2vw,22px);line-height:1.35;color:#d6e7e0;margin:22px 0 26px;max-width:560px}
 .term{font-family:var(--mono);font-size:14px;line-height:1.7;background:var(--ink-2);border:1px solid var(--line);border-radius:10px;padding:16px 18px;color:#cfe9df;max-width:560px;overflow-x:auto}
 .term .p{color:var(--amber)} .term .h{color:#6f8a82} .term .o{color:#f08a6c}
@@ -171,8 +172,7 @@ footer .fr{text-align:right;align-self:flex-end}
 <header class="hero">
   <div class="wrap">
     <div>
-      <p class="tag">// A field guide to mental health in cyber security</p>
-      <h1>Self<br><span>Pwning.</span></h1>
+      <h1><span class="kicker">// A field guide to mental health in cyber security</span>Self<br><span>Pwning.</span></h1>
       <p class="lede">A free pocket field guide to stress, anxiety, burnout and imposter syndrome in cyber security, and how to stop compromising yourself.</p>
       <div class="term" aria-label="Terminal illustration">
         <span class="p">$</span> nmap -sV --script=wellbeing localhost<br>
