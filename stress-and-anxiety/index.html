@@ -241,6 +241,11 @@ footer .fr{text-align:right;align-self:flex-end}
 .guidecta{background:#efe9dc;border:1px solid var(--rule);border-radius:14px;padding:24px;margin-top:28px}
 .guidecta h3{font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:22px;margin-bottom:8px}
 .guidecta .btn.ghost{color:var(--ink);border-color:var(--ink)}
+.next{background:var(--ink);color:var(--paper);border-radius:14px;padding:28px 28px 30px;margin:0 0 8px}
+.next .kick{color:var(--mint);margin-bottom:0}
+.next h2{color:var(--paper);font-size:clamp(28px,5vw,40px);margin:6px 0 10px}
+.next p{color:#d6e7e0;margin-bottom:18px}
+@media (max-width:520px){.next{padding:24px 18px}.next .btn{flex-wrap:wrap;gap:2px 10px;padding:14px 12px;text-align:center}}
 .more{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
 .more a{display:block;text-decoration:none;background:var(--card);border:1.5px solid var(--ink);border-radius:12px;padding:18px 20px}
 .more a b{display:block;font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:19px}
@@ -284,8 +289,7 @@ footer .fr{text-align:right;align-self:flex-end}
     <p class="lede">Your body's own incident response: what stress and anxiety are, why security work is so exposed, and everyday controls that help. From the free Self Pwning field guide.</p>
     <p class="meta" style="font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--sage);margin:-12px 0 22px">By <a href="/about/" style="color:var(--amber)">Sam Macdonald</a> · Updated <time datetime="2026-12-22">22 December 2026</time> · <a href="#sources" style="color:var(--amber)">15 sources</a></p>
     <div class="cta">
-      <a class="btn primary" href="/Self-Pwning-Field-Guide.pdf" target="_blank" rel="noopener">Read the full guide <small>20 pages</small></a>
-      <a class="btn ghost" href="/Self-Pwning-Field-Guide.pdf" download>Download PDF</a>
+      <a class="btn ghost" href="/Self-Pwning-Field-Guide.pdf" download>Download the full guide <small>PDF, 20 pages</small></a>
     </div>
     <nav class="toc" aria-label="On this page"><a href="#what-is-stress">What is stress?</a><a href="#signs-of-stress">Signs of stress</a><a href="#what-is-anxiety">What is anxiety?</a><a href="#why-cyber-is-exposed">Why cyber is exposed</a><a href="#organise-your-time">Organise your time</a><a href="#identify-your-triggers">Identify your triggers</a><a href="#dont-forget-the-basics">Don't forget the basics</a><a href="#stress-faq">FAQ</a><a href="#sources">Sources</a></nav>
   </div>
@@ -348,6 +352,7 @@ footer .fr{text-align:right;align-self:flex-end}
 <section class="pg" id="stress-faq"><header class="pghead"><p class="kick">// FAQ</p><h2>Stress &amp; anxiety <br>questions</h2><p class="hand" aria-hidden="true">no question is <br>a false positive</p><p class="psub">Quick answers to what people ask most</p></header>
 <div class="faq"><div class="faq-q"><h3>What&#x27;s the difference between stress and anxiety?</h3><p>Stress is your body&#x27;s response when the challenges you face exceed your perceived ability to cope. Anxiety is persistent worry, fear or unease, often out of proportion to the situation or without a clear trigger.<sup class="ref" id="c4c"><a href="#ref-4" aria-label="Source 4">4</a></sup> Think of anxiety as the alarm that keeps ringing after the threat has gone.</p></div><div class="faq-q"><h3>What are the signs of stress?</h3><p>In your body: muscle aches, headaches, sleep problems, fatigue, or feeling sick or dizzy. In how you behave: eating too much or too little, irritability, feeling tearful, struggling to concentrate, clenching your jaw or withdrawing from people.<sup class="ref" id="c1c"><a href="#ref-1" aria-label="Source 1">1</a></sup> One bad night isn&#x27;t a breach, but several signs sticking around for weeks is worth acting on.</p></div><div class="faq-q"><h3>Is some stress good for you?</h3><p>Yes, up to a point. The Yerkes–Dodson curve is a popular model, not a proven law, but the idea is that performance improves as pressure rises, until you pass the sweet spot and more stress makes you worse.<sup class="ref" id="c3b"><a href="#ref-3" aria-label="Source 3">3</a></sup> Too little hurts too: weeks with nothing to do, like sitting on the bench between projects, can be just as draining as overwork.<sup class="ref" id="c5b"><a href="#ref-5" aria-label="Source 5">5</a></sup></p></div><div class="faq-q"><h3>Why is cyber security so stressful?</h3><p>Alert queues that never end, back-to-back engagements with report deadlines stacking up, incidents outside working hours, the fear of an empty report, and blame that lands on people rather than systems. None of this means you&#x27;re in the wrong job. It means the job has real hazards, and hazards need controls.</p></div><div class="faq-q"><h3>How can I calm down quickly when stress spikes?</h3><p>Try box breathing: breathe in for 4 seconds, hold for 4, breathe out for 4, hold for 4, and repeat four times. It can ease anxiety, and works mid-call without anyone noticing.<sup class="ref" id="c6b"><a href="#ref-6" aria-label="Source 6">6</a></sup> If anxiety is spiralling, use the 5-4-3-2-1 scan: name 5 things you can see, 4 you can touch, 3 you can hear, 2 you can smell and 1 you can taste.<sup class="ref" id="c8b"><a href="#ref-8" aria-label="Source 8">8</a></sup></p></div><div class="faq-q"><h3>When should I get help for anxiety?</h3><p>If your anxiety is ongoing or intense, talk to a GP or therapist. It can be part of an anxiety disorder, such as generalised anxiety disorder (GAD), which deserves a professional assessment.<sup class="ref" id="c4d"><a href="#ref-4" aria-label="Source 4">4</a></sup> You don&#x27;t need to wait until it&#x27;s a crisis.</p></div></div>
 </section>
+<div class="next"><p class="kick">// Part 1 complete</p><h2>Next up: burnout</h2><p>What happens when "too much" never ends: the signs, the causes and four workstreams for recovery.</p><a class="btn primary" href="/burnout/">Read Part 2: Burnout →</a></div>
 <section class="pg" id="sources">
   <header class="pghead"><p class="kick">// Evidence log</p><h2>Sources</h2><p class="hand" aria-hidden="true">trust, <br>but verify</p><p class="psub">Where the facts on this page come from</p></header>
   <p>The numbered facts and figures come from the sources below. The rest draws on my own experience and conversations in security. Spotted something out of date? <a href="/contact/">Tell me</a> and I'll fix it. Numbers are shared across the whole guide: <a href="/sources/">see all 27 sources</a>.</p>
@@ -372,7 +377,7 @@ footer .fr{text-align:right;align-self:flex-end}
 <div class="guidecta">
   <h3>Print it for your team</h3>
   <p>This page is pages 3 to 9 of the free Self Pwning field guide. The PDF has the worksheets ready to fill in, and prints as an A4 booklet.</p>
-  <div class="cta" style="margin-top:14px"><a class="btn primary" href="/Self-Pwning-Field-Guide.pdf" target="_blank" rel="noopener">Read the guide</a><a class="btn ghost" href="/Self-Pwning-Field-Guide-PRINT-booklet.pdf" download>Print booklet</a></div>
+  <div class="cta" style="margin-top:14px"><a class="btn ghost" href="/Self-Pwning-Field-Guide-PRINT-booklet.pdf" download>Print booklet</a></div>
 </div>
 <div class="gethelp" role="note">
   <h3>Need to talk now?</h3>

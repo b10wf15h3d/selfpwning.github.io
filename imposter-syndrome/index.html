@@ -241,6 +241,11 @@ footer .fr{text-align:right;align-self:flex-end}
 .guidecta{background:#efe9dc;border:1px solid var(--rule);border-radius:14px;padding:24px;margin-top:28px}
 .guidecta h3{font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:22px;margin-bottom:8px}
 .guidecta .btn.ghost{color:var(--ink);border-color:var(--ink)}
+.next{background:var(--ink);color:var(--paper);border-radius:14px;padding:28px 28px 30px;margin:0 0 8px}
+.next .kick{color:var(--mint);margin-bottom:0}
+.next h2{color:var(--paper);font-size:clamp(28px,5vw,40px);margin:6px 0 10px}
+.next p{color:#d6e7e0;margin-bottom:18px}
+@media (max-width:520px){.next{padding:24px 18px}.next .btn{flex-wrap:wrap;gap:2px 10px;padding:14px 12px;text-align:center}}
 .more{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
 .more a{display:block;text-decoration:none;background:var(--card);border:1.5px solid var(--ink);border-radius:12px;padding:18px 20px}
 .more a b{display:block;font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:19px}
@@ -284,8 +289,7 @@ footer .fr{text-align:right;align-self:flex-end}
     <p class="lede">Social engineering, run by your own brain: why imposter syndrome thrives in security, how to spot the thoughts, and how to fight back. From the free Self Pwning field guide.</p>
     <p class="meta" style="font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;color:var(--sage);margin:-12px 0 22px">By <a href="/about/" style="color:var(--amber)">Sam Macdonald</a> · Updated <time datetime="2026-12-22">22 December 2026</time> · <a href="#sources" style="color:var(--amber)">5 sources</a></p>
     <div class="cta">
-      <a class="btn primary" href="/Self-Pwning-Field-Guide.pdf" target="_blank" rel="noopener">Read the full guide <small>20 pages</small></a>
-      <a class="btn ghost" href="/Self-Pwning-Field-Guide.pdf" download>Download PDF</a>
+      <a class="btn ghost" href="/Self-Pwning-Field-Guide.pdf" download>Download the full guide <small>PDF, 20 pages</small></a>
     </div>
     <nav class="toc" aria-label="On this page"><a href="#what-is-imposter-syndrome">What is it?</a><a href="#imposter-syndrome-in-cyber">In cyber</a><a href="#talk-to-others-stop-the-scroll">Talk to others · Stop the scroll</a><a href="#the-bs-list">The BS List</a><a href="#the-cookie-jar">The Cookie Jar</a><a href="#imposter-faq">FAQ</a><a href="#sources">Sources</a></nav>
   </div>
@@ -320,6 +324,7 @@ footer .fr{text-align:right;align-self:flex-end}
 <section class="pg" id="imposter-faq"><header class="pghead"><p class="kick">// FAQ</p><h2>Imposter syndrome <br>questions</h2><p class="hand" aria-hidden="true">real imposters <br>don't ask</p><p class="psub">Quick answers to what people ask most</p></header>
 <div class="faq"><div class="faq-q"><h3>What is imposter syndrome?</h3><p>Imposter syndrome is a pattern where you downplay your achievements and believe you&#x27;re secretly a fraud who doesn&#x27;t deserve them. It isn&#x27;t a recognised medical diagnosis, and there&#x27;s no single agreed test for it.<sup class="ref" id="c23f"><a href="#ref-23" aria-label="Source 23">23</a></sup> It&#x27;s also called the imposter phenomenon.</p></div><div class="faq-q"><h3>How common is imposter syndrome?</h3><p>Very. In one well-known survey, about 70% of people had felt like an imposter at some point in their career.<sup class="ref" id="c25b"><a href="#ref-25" aria-label="Source 25">25</a></sup> Across 62 studies the figure ranges from 9% to 82%, depending on how it&#x27;s measured, and it affects men and women.<sup class="ref" id="c23g"><a href="#ref-23" aria-label="Source 23">23</a></sup></p></div><div class="faq-q"><h3>Why is imposter syndrome so common in cyber security?</h3><p>High expectations, technology that never stops changing (new tools, TTPs, cloud, AI), high stakes that make any mistake feel like proof, and remote work that means less casual praise. Offence, defence, GRC or research: nobody&#x27;s immune.</p></div><div class="faq-q"><h3>What are the signs of imposter syndrome?</h3><p>Being sensitive to small mistakes or criticism, overworking, setting impossibly high standards, low self-confidence, and crediting luck or other people for your success. It often sounds like “I only got this job through luck” or “Anyone would have found that bug.”</p></div><div class="faq-q"><h3>Does imposter syndrome mean I&#x27;m not good enough?</h3><p>Usually the opposite. Worrying that you&#x27;re not good enough often means you understand how big the field is, and actual frauds rarely lose sleep over it. Try the colleague test: would you say that thought to a teammate who&#x27;d done the same work? If not, it&#x27;s the imposter talking.</p></div><div class="faq-q"><h3>How do I deal with imposter syndrome?</h3><p>Talk to others: a mentor, a few cheerleaders, or just someone you trust, because saying the thought out loud shows how inaccurate it sounds. Cut back on the comparison scroll. Then collect evidence: write a BS list to debunk the obstacles your brain invents, and keep a cookie jar of wins to read back when doubt hits.</p></div></div>
 </section>
+<div class="next"><p class="kick">// All three parts complete</p><h2>That's the guide</h2><p>Take it with you, print it for your team, or send it to someone who needs it.</p><a class="btn primary" href="/Self-Pwning-Field-Guide.pdf" download>Download the full guide <small>PDF, 20 pages</small></a></div>
 <section class="pg" id="sources">
   <header class="pghead"><p class="kick">// Evidence log</p><h2>Sources</h2><p class="hand" aria-hidden="true">trust, <br>but verify</p><p class="psub">Where the facts on this page come from</p></header>
   <p>The numbered facts and figures come from the sources below. The rest draws on my own experience and conversations in security. Spotted something out of date? <a href="/contact/">Tell me</a> and I'll fix it. Numbers are shared across the whole guide: <a href="/sources/">see all 27 sources</a>.</p>
@@ -334,7 +339,7 @@ footer .fr{text-align:right;align-self:flex-end}
 <div class="guidecta">
   <h3>Print it for your team</h3>
   <p>This page is pages 14 to 18 of the free Self Pwning field guide. The PDF has the worksheets ready to fill in, and prints as an A4 booklet.</p>
-  <div class="cta" style="margin-top:14px"><a class="btn primary" href="/Self-Pwning-Field-Guide.pdf" target="_blank" rel="noopener">Read the guide</a><a class="btn ghost" href="/Self-Pwning-Field-Guide-PRINT-booklet.pdf" download>Print booklet</a></div>
+  <div class="cta" style="margin-top:14px"><a class="btn ghost" href="/Self-Pwning-Field-Guide-PRINT-booklet.pdf" download>Print booklet</a></div>
 </div>
 <div class="gethelp" role="note">
   <h3>Need to talk now?</h3>
