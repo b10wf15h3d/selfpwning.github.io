@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About Sam Macdonald and Self Pwning</title>
+<title>Sam Macdonald: Cyber Security Mental Health Speaker · Self Pwning</title>
 <meta name="description" content="Who's behind Self Pwning: Sam Macdonald, an offensive security consultant who turned a series of talks on mental health in infosec into a free field guide.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://selfpwning.com/about/">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://selfpwning.com/about/">
-<meta property="og:title" content="About Sam Macdonald and Self Pwning">
+<meta property="og:title" content="Sam Macdonald: Cyber Security Mental Health Speaker · Self Pwning">
 <meta property="og:description" content="Who's behind Self Pwning: Sam Macdonald, an offensive security consultant who turned a series of talks on mental health in infosec into a free field guide.">
 <meta property="og:image" content="https://selfpwning.com/assets/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -65,6 +65,14 @@ h2 span{color:var(--amber)}
 main p{margin-bottom:14px}
 main p a,ul li a{color:var(--amber)}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+/* talks */
+.talks{border-top:1px solid var(--line);margin:0 0 24px}
+.talks li{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:2px 14px;align-items:baseline;padding:12px 0;margin:0;border-bottom:1px solid var(--line)}
+.talks li::before{content:none}
+.talks .yr{font-family:Mono;font-weight:700;font-size:15px;color:var(--mint)}
+.talks .ev{font-family:Archivo;font-weight:900;font-size:18px;line-height:1.3}
+.talks .tk{font-size:16px;color:#c3cad5}
+@media (max-width:560px){.talks li{grid-template-columns:56px minmax(0,1fr)}.talks .tk{grid-column:2}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://selfpwning.com/about/","name":"About Self Pwning","inLanguage":"en-GB","isPartOf":{"@id":"https://selfpwning.com/#website"},"mainEntity":{"@type":"Person","@id":"https://selfpwning.com/#sam","name":"Sam Macdonald","url":"https://selfpwning.com/about/","email":"mailto:hello@selfpwning.com","contactPoint":{"@type":"ContactPoint","contactType":"general enquiries","email":"hello@selfpwning.com","url":"https://selfpwning.com/contact/","availableLanguage":"en-GB"},"image":"https://selfpwning.com/assets/sam.webp","jobTitle":"Offensive Security Consultant","knowsAbout":["Cyber security","Offensive security","Mental health in cyber security","Stress and anxiety","Burnout","Imposter syndrome"],"sameAs":["https://www.linkedin.com/in/sam-macdonald-66967642/","https://sam-macdonald.com/"]}}</script>
 <script data-goatcounter="https://selfpwn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
@@ -91,6 +99,21 @@ main p a,ul li a{color:var(--amber)}
       <li><b>It isn't medical advice.</b> If you're struggling, please talk to a GP, doctor or therapist.</li>
       <li>If you need someone right now, use the <a href="/#help">helplines on the home page</a>.</li>
     </ul>
+
+    <h2 id="talks">Book me <span>to speak</span></h2>
+    <p>I give talks on stress, burnout and imposter syndrome in cyber security, for conferences, meetups and company teams. They're honest, practical and told in security language.</p>
+    <p>Where I've spoken on mental health so far:</p>
+    <ul class="talks">
+      <li><span class="yr">2026</span><span class="ev">BSides Barcelona</span><span class="tk">Self Pwning</span></li>
+      <li><span class="yr">2026</span><span class="ev">CRESTCon</span><span class="tk">Self Pwning</span></li>
+      <li><span class="yr">2025</span><span class="ev">BSides London</span><span class="tk">Self Pwning</span></li>
+      <li><span class="yr">2025</span><span class="ev">BSides Vienna</span><span class="tk">Self Pwning</span></li>
+      <li><span class="yr">2025</span><span class="ev">BSides Kent</span><span class="tk">Dealing With Imposter Syndrome</span></li>
+      <li><span class="yr">2024</span><span class="ev">BSides Ljubljana</span><span class="tk">Dealing With Imposter Syndrome</span></li>
+      <li><span class="yr">2024</span><span class="ev">Elbsides</span><span class="tk">Dealing With Imposter Syndrome</span></li>
+    </ul>
+    <p>Want one for your event or team?</p>
+    <div class="links"><a class="btn primary" href="/contact/">Ask about a talk</a></div>
 
     <h2>How the guide <span>is made</span></h2>
     <ul>
