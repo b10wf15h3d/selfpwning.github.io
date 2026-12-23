@@ -40,8 +40,8 @@
 
 :root{
   --ink:#1b2230; --ink-2:#141a25; --line:#3a4456; --paper:#f7f3ea; --card:#fffdf8;
-  --teal:#2e7d6f; --teal-soft:#e2eee8; --mint:#8fd1bd; --sage:#9fb8b0;
-  --amber:#f2c14e; --amber-soft:#fbefcc; --coral:#d9573a; --grey:#6b7280; --rule:#d8d0bf;
+  --teal:#2a7366; --teal-soft:#e2eee8; --mint:#8fd1bd; --sage:#9fb8b0;
+  --amber:#f2c14e; --amber-soft:#fbefcc; --coral:#d9573a; --grey:#5f6674; --rule:#d8d0bf;
   --serif:Serif4,Georgia,serif; --sans:Archivo,system-ui,sans-serif; --mono:Mono,ui-monospace,Menlo,monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -288,6 +288,13 @@ html{scroll-padding-top:44px}
 .bar a{display:inline-flex;align-items:center;min-height:44px}
 @media (max-width:520px){.bar .wrap a:last-child{font-size:12px;letter-spacing:.08em}}
 @media print{.bar{position:static}}
+/* darker small text, for readable contrast */
+.hand,.note{color:#bf4329}
+.b-high{color:var(--ink)}
+.badge{font-size:12px}
+.ws th{font-size:12px;letter-spacing:.08em}
+.fine{font-size:13px}
+@media (max-width:520px){.bar .wrap{font-size:11.5px;letter-spacing:.04em;gap:8px}}
 </style>
 <script data-goatcounter="https://selfpwn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
