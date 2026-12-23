@@ -161,13 +161,20 @@ footer .fr{text-align:right;align-self:flex-end}
   footer .fr{text-align:left}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+/* top bar stays in view so the helplines are always one tap away */
+html{scroll-padding-top:44px}
+.bar{position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.bar .wrap{padding-top:0;padding-bottom:0}
+.bar a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:520px){.bar .wrap a:last-child{font-size:12px;letter-spacing:.08em}}
+@media print{.bar{position:static}}
 </style>
 <script data-goatcounter="https://selfpwn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <a class="skip" href="#help">Skip to helplines</a>
 
-<div class="bar"><div class="wrap"><span>Field Guide · Vol. 01</span><a href="#help">Need help now? ↓</a></div></div>
+<div class="bar"><div class="wrap"><span>Field Guide · Vol. 01</span><a href="#help">Need help now?</a></div></div>
 
 <header class="hero">
   <div class="wrap">
