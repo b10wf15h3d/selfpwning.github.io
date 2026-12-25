@@ -1,0 +1,29 @@
+# Tells Bing and other IndexNow search engines when a page changes.
+# Google doesn't use IndexNow. Nothing here is loaded by visitors.
+name: IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "1377f305418245b0a6f49180788da8b6.txt"
+  workflow_dispatch: # "Run workflow" button: sends every page in the sitemap
+
+permissions:
+  contents: read
+
+jobs:
+  notify:
+    if: github.repository == 'b10wf15h3d/selfpwning.github.io'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - run: python3 .github/indexnow.py
+        env:
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
