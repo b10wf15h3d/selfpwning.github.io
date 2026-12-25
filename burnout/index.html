@@ -174,7 +174,7 @@ footer .fr{text-align:right;align-self:flex-end}
 .chev li{position:relative;padding-left:24px;margin-bottom:8px}
 .chev li::before{content:"›";position:absolute;left:4px;top:-1px;color:var(--ink);font-family:var(--sans);font-weight:900}
 .checks{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px;margin:6px 0 18px}
-.checks h4{font-family:var(--sans);font-weight:700;font-size:16px;margin:8px 0 6px}
+.checks h3,.checks h4,.checks .gap{font-family:var(--sans);font-weight:700;font-size:16px;margin:8px 0 6px}
 .checks ul{list-style:none}
 .checks li{position:relative;padding-left:28px;margin-bottom:6px;font-size:17px;line-height:1.4}
 .checks li::before{content:"";position:absolute;left:0;top:4px;width:14px;height:14px;border:1.5px solid var(--ink);border-radius:2px;background:var(--card)}
@@ -185,8 +185,8 @@ footer .fr{text-align:right;align-self:flex-end}
 .co.d{background:var(--ink);color:var(--paper);border-left:6px solid var(--coral)}
 .co.d b.lab{color:var(--amber)}
 .co.d a{color:var(--amber)}
-.co h4{font-family:var(--sans);font-weight:700;font-size:17px;margin-bottom:4px}
-.co.d h4{color:var(--amber)}
+.co h3,.co h4{font-family:var(--sans);font-weight:700;font-size:17px;margin-bottom:4px}
+.co.d h3,.co.d h4{color:var(--amber)}
 .term.inline{margin:18px 0;max-width:none;font-size:13.5px}
 .fine{font-family:var(--mono);font-size:12px;color:var(--grey);line-height:1.5;margin-top:6px}
 .fig{margin:16px 0 6px;max-width:660px}
@@ -202,10 +202,10 @@ footer .fr{text-align:right;align-self:flex-end}
 .steps{list-style:none;margin:6px 0 18px}
 .steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;margin-bottom:14px}
 .steps .num{width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-family:var(--sans);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:2px}
-.steps h4{font-family:var(--sans);font-weight:700;text-transform:uppercase;font-size:15.5px}
+.steps h3,.steps h4{font-family:var(--sans);font-weight:700;text-transform:uppercase;font-size:15.5px}
 .steps p{margin:0;font-size:17px;line-height:1.45}
 .box{background:var(--teal-soft);border-left:6px solid var(--teal);border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
-.box h4{font-family:var(--sans);font-weight:700;font-size:16px;margin-bottom:6px}
+.box h3,.box h4{font-family:var(--sans);font-weight:700;font-size:16px;margin-bottom:6px}
 .ticks{list-style:none;font-family:var(--mono);font-size:13.5px;line-height:1.7}
 .ticks li::before{content:"✓ ";color:var(--teal)}
 .fill .ln{display:flex;gap:12px;align-items:center;margin:14px 0}
@@ -219,7 +219,7 @@ footer .fr{text-align:right;align-self:flex-end}
 .ws td.q{font-style:italic;color:#9b3d27}
 .ws td.k{font-family:var(--sans);font-weight:700;font-size:15px}
 .ws.vs td{width:50%}
-.basics h4{font-family:var(--sans);font-weight:700;text-transform:uppercase;font-size:16px;margin:18px 0 4px}
+.basics h3,.basics h4{font-family:var(--sans);font-weight:700;text-transform:uppercase;font-size:16px;margin:18px 0 4px}
 .basics p{margin:0}
 .audit{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;font-size:15.5px;margin:6px 0}
 .audit div{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding:6px 0}
@@ -231,7 +231,7 @@ footer .fr{text-align:right;align-self:flex-end}
 .ideas{columns:2;column-gap:28px}
 .ideas li{break-inside:avoid}
 .ex{background:var(--teal-soft);border-left:6px solid var(--teal);border-radius:0 8px 8px 0;padding:12px 18px;margin:18px 0}
-.ex h4{font-family:var(--sans);font-weight:700;font-size:15.5px;margin-bottom:4px}
+.ex h3,.ex h4{font-family:var(--sans);font-weight:700;font-size:15.5px;margin-bottom:4px}
 .ex .ws{margin:0}
 .gethelp{background:var(--ink);color:var(--paper);border-left:6px solid var(--coral);border-radius:0 12px 12px 0;padding:20px 22px;margin-top:48px}
 .gethelp h3{font-family:var(--sans);color:var(--amber);font-size:20px;margin-bottom:6px}
@@ -317,7 +317,7 @@ html{scroll-padding-top:44px}
 <section class="pg" id="what-is-burnout"><header class="pghead"><p class="kick">// Part 2 · Burnout</p><h2>What is<br>burnout?</h2><p class="hand" aria-hidden="true">running on 2% <br>is not a personality</p><p class="psub">What happens when "too much" never ends</p></header>
 <blockquote class="def">A state of emotional, physical and mental exhaustion caused by prolonged stress, most often from work.<sup class="ref" id="c16a"><a href="#ref-16" aria-label="Source 16">16</a></sup></blockquote>
 <ul class="chev"><li><b>Not a medical condition.</b> The World Health Organization calls it an "occupational phenomenon".<sup class="ref" id="c17a"><a href="#ref-17" aria-label="Source 17">17</a></sup> Researchers measure it with questionnaires,<sup class="ref" id="c18a"><a href="#ref-18" aria-label="Source 18">18</a></sup> and it has very recognisable signs.</li><li><b>Only work?</b> The WHO keeps the word for work.<sup class="ref" id="c17b"><a href="#ref-17" aria-label="Source 17">17</a></sup> Others, like the Mental Health Foundation, say life outside work plays a part too, such as studying or caring for someone.<sup class="ref" id="c16b"><a href="#ref-16" aria-label="Source 16">16</a></sup></li><li><b>Remember the curve.</b> Live on the "too much" side for long enough and burnout is where you end up. (See the <a href="/stress-and-anxiety/#what-is-stress">Yerkes–Dodson curve</a>.)</li></ul>
-<div class="checks"><div><h4>In your body</h4><ul><li>Exhaustion and fatigue</li><li>Sleep problems</li><li>Muscle aches and headaches</li><li>Getting ill more often</li><li>Stomach problems</li></ul></div><div><h4>In how you behave</h4><ul><li>Eating too much or too little</li><li>Irritability, mood changes</li><li>Withdrawing socially</li><li>Emotional detachment</li><li>Procrastination</li><li>Unable to concentrate</li></ul></div></div>
+<div class="checks"><div><h3>In your body</h3><ul><li>Exhaustion and fatigue</li><li>Sleep problems</li><li>Muscle aches and headaches</li><li>Getting ill more often</li><li>Stomach problems</li></ul></div><div><h3>In how you behave</h3><ul><li>Eating too much or too little</li><li>Irritability, mood changes</li><li>Withdrawing socially</li><li>Emotional detachment</li><li>Procrastination</li><li>Unable to concentrate</li></ul></div></div>
 <p class="fine">Most of these signs are listed by the Mental Health Foundation<sup class="ref" id="c16c"><a href="#ref-16" aria-label="Source 16">16</a></sup> or HelpGuide.<sup class="ref" id="c19a"><a href="#ref-19" aria-label="Source 19">19</a></sup> A review of 36 long-term studies also found that burnout predicts later insomnia, headaches, muscle pain, stomach problems and depressive symptoms.<sup class="ref" id="c20a"><a href="#ref-20" aria-label="Source 20">20</a></sup></p>
 <div class="co y"><b class=lab>Work-shaped or life-shaped?</b> A useful test: if your energy and curiosity come back the moment the laptop closes (studying, side projects, hobbies), the problem is probably the job, not you.</div>
 <div class="co d"><b class=lab>Escalate now:</b> if burnout has turned into feeling hopeless, or thinking life isn't worth living, please talk to someone today. <a href="/#help">Helplines are here.</a></div>
@@ -325,15 +325,15 @@ html{scroll-padding-top:44px}
 <p class="fine">Comparison adapted from HelpGuide.<sup class="ref" id="c19b"><a href="#ref-19" aria-label="Source 19">19</a></sup> It's a rule of thumb, and you can have both at once.</p>
 <h3 class="mini">Common causes at work</h3><div class="checks"><div><h4>Workload &amp; pressure</h4><ul><li>Unmanageable workload</li><li>Unrealistic expectations</li><li>Long hours</li></ul><h4>Control &amp; recognition</h4><ul><li>Little say in how you work</li><li>Effort goes unrecognised</li></ul></div><div><h4>Environment</h4><ul><li>Toxic culture</li><li>Unclear role or expectations</li><li>No manager, no support</li><li>Unfair treatment</li></ul><h4>Balance</h4><ul><li>Work spilling into life</li><li>Job insecurity</li></ul></div></div><p class="fine">Most of these causes are listed by the Mental Health Foundation.<sup class="ref" id="c16d"><a href="#ref-16" aria-label="Source 16">16</a></sup> They also fit the six areas that researchers link to burnout: workload, control, reward, community, fairness and values.<sup class="ref" id="c21a"><a href="#ref-21" aria-label="Source 21">21</a></sup></p><div class="co y"><b class=lab>Burnout is usually an organisational problem</b> that shows up in a person. Time off and self-care can help you recover, but they don't fix the cause.<sup class="ref" id="c18b"><a href="#ref-18" aria-label="Source 18">18</a></sup> Fixing it is not just on you.</div></section><section class="pg" id="dealing-with-burnout"><header class="pghead"><p class="kick">// Eradication &amp; recovery</p><h2>Dealing with<br>burnout</h2><p class="hand" aria-hidden="true">recovery is a <br>project. give it <br>a plan</p><p class="psub">Four workstreams for recovery</p></header>
 <div class="basics">
-<h4>01 · Prioritise rest &amp; self-care</h4><ul class="chev"><li><b>Take time off.</b> Use your leave to fully disconnect, not to catch up on email.</li><li><b>Take regular breaks.</b> Stretch, walk, or just step away.</li><li><b>Prioritise sleep</b> with a relaxing, screen-free bedtime routine.</li><li><b>Eat well.</b> Go easy on sugar, caffeine and alcohol.</li></ul>
-<h4>02 · Seek support</h4><ul class="chev"><li><b>Talk to others:</b> friends, family, colleagues.</li><li><b>Consider professional help.</b> A therapist or counsellor can give you real strategies.</li><li><b>Talk to your manager.</b> If it's work-related, workload can be adjusted. They can't fix what they don't know about.</li></ul>
-<h4>03 · Set boundaries</h4><ul class="chev"><li><b>Learn to say no</b> to commitments that tip you over.</li><li><b>Separate work and life</b> with clear limits on your hours.</li><li><b>Disconnect.</b> Schedule time away from all devices.</li></ul>
-<h4>04 · Re-engage with life</h4><ul class="chev"><li><b>Exercise regularly.</b> A 10-minute walk can lift your mood.<sup class="ref" id="c12a"><a href="#ref-12" aria-label="Source 12">12</a></sup></li><li><b>Make time for hobbies</b> and people that bring you joy.</li><li><b>Practise mindfulness:</b> meditation, deep breathing, staying grounded.</li></ul>
+<h3>01 · Prioritise rest &amp; self-care</h3><ul class="chev"><li><b>Take time off.</b> Use your leave to fully disconnect, not to catch up on email.</li><li><b>Take regular breaks.</b> Stretch, walk, or just step away.</li><li><b>Prioritise sleep</b> with a relaxing, screen-free bedtime routine.</li><li><b>Eat well.</b> Go easy on sugar, caffeine and alcohol.</li></ul>
+<h3>02 · Seek support</h3><ul class="chev"><li><b>Talk to others:</b> friends, family, colleagues.</li><li><b>Consider professional help.</b> A therapist or counsellor can give you real strategies.</li><li><b>Talk to your manager.</b> If it's work-related, workload can be adjusted. They can't fix what they don't know about.</li></ul>
+<h3>03 · Set boundaries</h3><ul class="chev"><li><b>Learn to say no</b> to commitments that tip you over.</li><li><b>Separate work and life</b> with clear limits on your hours.</li><li><b>Disconnect.</b> Schedule time away from all devices.</li></ul>
+<h3>04 · Re-engage with life</h3><ul class="chev"><li><b>Exercise regularly.</b> A 10-minute walk can lift your mood.<sup class="ref" id="c12a"><a href="#ref-12" aria-label="Source 12">12</a></sup></li><li><b>Make time for hobbies</b> and people that bring you joy.</li><li><b>Practise mindfulness:</b> meditation, deep breathing, staying grounded.</li></ul>
 </div>
 <div class="co t"><b class=lab>Be patient.</b> Recovering from burnout can take weeks, months or even years, not a long weekend.<sup class="ref" id="c19c"><a href="#ref-19" aria-label="Source 19">19</a></sup> In one study, burnout patients were better after 18 months, but still had more symptoms than healthy people.<sup class="ref" id="c22a"><a href="#ref-22" aria-label="Source 22">22</a></sup> Progress counts even when it's slow.</div>
 </section><section class="pg" id="burnout-go-bag"><header class="pghead"><p class="kick">// Pre-incident preparation</p><h2>Your burnout<br>go-bag</h2><p class="hand" aria-hidden="true">snacks are a <br>legitimate <br>security control</p><p class="psub">Pack it before you need it</p></header>
 <p>A go-bag is a list of small, ready-made things that reliably make you feel more human. When you're running low, you don't need to think. You just grab from the bag.</p>
-<div class="box"><h4>Ideas to steal</h4><ul class="chev ideas" style="margin:0"><li>Call a family member weekly</li><li>Join a local club (running, climbing, anything)</li><li>Walk instead of drive</li><li>Uplifting podcasts and calm music</li><li>Favourite snacks always to hand</li><li>Alcohol-free drinks in the fridge</li><li>A reminder to text a friend</li><li>A catch-up with a mate</li><li>Keep your CV up to date. Options feel like control</li><li>Submit a talk to a community con</li></ul></div>
+<div class="box"><h3>Ideas to steal</h3><ul class="chev ideas" style="margin:0"><li>Call a family member weekly</li><li>Join a local club (running, climbing, anything)</li><li>Walk instead of drive</li><li>Uplifting podcasts and calm music</li><li>Favourite snacks always to hand</li><li>Alcohol-free drinks in the fridge</li><li>A reminder to text a friend</li><li>A catch-up with a mate</li><li>Keep your CV up to date. Options feel like control</li><li>Submit a talk to a community con</li></ul></div>
 <h3 class="mini">My go-bag</h3><div class="fill"><div class="ln"><span class="cb"></span></div><div class="ln"><span class="cb"></span></div><div class="ln"><span class="cb"></span></div><div class="ln"><span class="cb"></span></div><div class="ln"><span class="cb"></span></div><div class="ln"><span class="cb"></span></div><div class="ln"><span class="cb"></span></div><div class="ln"><span class="cb"></span></div></div>
 </section>
 <section class="pg" id="burnout-faq"><header class="pghead"><p class="kick">// FAQ</p><h2>Burnout <br>questions</h2><p class="hand" aria-hidden="true">asking is a <br>strength, not <br>a vuln</p><p class="psub">Quick answers to what people ask most</p></header>
