@@ -108,6 +108,23 @@ section.block{padding:84px 0}
 .also{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
 .chip{font-family:var(--mono);font-size:13px;background:var(--teal-soft);color:#1f5a4f;border-radius:999px;padding:7px 13px}
 
+/* why it matters */
+section.block.why{padding-top:0}
+.why h2{text-wrap:balance}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 56px;align-items:start}
+.why-text p{margin-bottom:14px}
+.why-text p:last-child{margin-bottom:0}
+.why b{font-family:var(--sans)}
+.shows{background:var(--ink);color:var(--paper);border-radius:14px;padding:24px 26px}
+.shows h3{font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:22px;margin-bottom:6px}
+.shows ul{list-style:none}
+.shows li{padding:12px 0;border-top:1px solid var(--line);font-size:16.5px;line-height:1.45;color:#d6e7e0}
+.shows li:first-child{border-top:0}
+.shows a{display:block;font-family:var(--sans);font-weight:700;font-size:17px;color:var(--amber)}
+.hazard{grid-column:1/-1;border-left:4px solid var(--teal);background:var(--teal-soft);border-radius:0 10px 10px 0;padding:16px 20px}
+.all-src{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--teal)}
+@media (max-width:860px){.why-grid{grid-template-columns:1fr}}
+
 /* help */
 .help{background:#efe9dc;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .danger{background:var(--ink);color:var(--paper);border-left:6px solid var(--coral);border-radius:0 12px 12px 0;padding:20px 22px;margin-bottom:28px}
@@ -238,6 +255,30 @@ html{scroll-padding-top:44px}
     </div>
     <div class="also">
       <span class="chip">checklists</span><span class="chip">worksheets</span><span class="chip">breathing &amp; grounding</span><span class="chip">trigger log</span><span class="chip">helplines</span>
+    </div>
+  </div>
+</section>
+
+<section class="block why" id="why">
+  <div class="wrap">
+    <div class="tag">// why it matters</div>
+    <h2>Why mental health matters in cyber security</h2>
+    <p class="sub">It's a demanding industry, and it takes its toll.</p>
+    <div class="why-grid">
+      <div class="why-text">
+        <p>Security work asks a lot of people. The alerts don't stop, incidents ignore office hours, and there's always something new to learn. When things go well, nobody notices. When they don't, everybody does.</p>
+        <p>It's getting harder, too. In <a href="https://www.isaca.org/about-us/newsroom/press-releases/2026/only-8-percent-of-organizations-global-enterprises-conduct-regular-ai-specific-response-exercises" target="_blank" rel="noopener">ISACA's 2026 survey</a> of over 1,800 cyber security professionals, <b>68%</b> said the job had grown more stressful in the past five years. Stress was also the top reason given for people leaving, named by <b>52%</b>.</p>
+        <p><a class="all-src" href="/sources/">See all the sources behind the guide →</a></p>
+      </div>
+      <div class="shows">
+        <h3>How it shows up</h3>
+        <ul>
+          <li><a href="/stress-and-anxiety/">Stress &amp; anxiety</a>You're off shift, but your head is still in the queue.</li>
+          <li><a href="/burnout/">Burnout</a>Work you used to enjoy leaves you exhausted and detached.</li>
+          <li><a href="/imposter-syndrome/">Imposter syndrome</a>You put every win down to luck and every mistake down to you.</li>
+        </ul>
+      </div>
+      <p class="hazard">They feed each other: long-term stress can lead to burnout, and feeling like a fraud can push you to overwork. None of this means you're weak or in the wrong job. It means the job has real hazards, and hazards need controls. That's what this guide is for.</p>
     </div>
   </div>
 </section>
