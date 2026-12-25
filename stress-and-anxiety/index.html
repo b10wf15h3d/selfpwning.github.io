@@ -174,7 +174,7 @@ footer .fr{text-align:right;align-self:flex-end}
 .chev li{position:relative;padding-left:24px;margin-bottom:8px}
 .chev li::before{content:"›";position:absolute;left:4px;top:-1px;color:var(--ink);font-family:var(--sans);font-weight:900}
 .checks{display:grid;grid-template-columns:1fr 1fr;gap:4px 28px;margin:6px 0 18px}
-.checks h4{font-family:var(--sans);font-weight:700;font-size:16px;margin:8px 0 6px}
+.checks h3,.checks h4,.checks .gap{font-family:var(--sans);font-weight:700;font-size:16px;margin:8px 0 6px}
 .checks ul{list-style:none}
 .checks li{position:relative;padding-left:28px;margin-bottom:6px;font-size:17px;line-height:1.4}
 .checks li::before{content:"";position:absolute;left:0;top:4px;width:14px;height:14px;border:1.5px solid var(--ink);border-radius:2px;background:var(--card)}
@@ -185,8 +185,8 @@ footer .fr{text-align:right;align-self:flex-end}
 .co.d{background:var(--ink);color:var(--paper);border-left:6px solid var(--coral)}
 .co.d b.lab{color:var(--amber)}
 .co.d a{color:var(--amber)}
-.co h4{font-family:var(--sans);font-weight:700;font-size:17px;margin-bottom:4px}
-.co.d h4{color:var(--amber)}
+.co h3,.co h4{font-family:var(--sans);font-weight:700;font-size:17px;margin-bottom:4px}
+.co.d h3,.co.d h4{color:var(--amber)}
 .term.inline{margin:18px 0;max-width:none;font-size:13.5px}
 .fine{font-family:var(--mono);font-size:12px;color:var(--grey);line-height:1.5;margin-top:6px}
 .fig{margin:16px 0 6px;max-width:660px}
@@ -202,10 +202,10 @@ footer .fr{text-align:right;align-self:flex-end}
 .steps{list-style:none;margin:6px 0 18px}
 .steps li{display:grid;grid-template-columns:34px 1fr;gap:12px;margin-bottom:14px}
 .steps .num{width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-family:var(--sans);font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;margin-top:2px}
-.steps h4{font-family:var(--sans);font-weight:700;text-transform:uppercase;font-size:15.5px}
+.steps h3,.steps h4{font-family:var(--sans);font-weight:700;text-transform:uppercase;font-size:15.5px}
 .steps p{margin:0;font-size:17px;line-height:1.45}
 .box{background:var(--teal-soft);border-left:6px solid var(--teal);border-radius:0 8px 8px 0;padding:14px 18px;margin:18px 0}
-.box h4{font-family:var(--sans);font-weight:700;font-size:16px;margin-bottom:6px}
+.box h3,.box h4{font-family:var(--sans);font-weight:700;font-size:16px;margin-bottom:6px}
 .ticks{list-style:none;font-family:var(--mono);font-size:13.5px;line-height:1.7}
 .ticks li::before{content:"✓ ";color:var(--teal)}
 .fill .ln{display:flex;gap:12px;align-items:center;margin:14px 0}
@@ -219,7 +219,7 @@ footer .fr{text-align:right;align-self:flex-end}
 .ws td.q{font-style:italic;color:#9b3d27}
 .ws td.k{font-family:var(--sans);font-weight:700;font-size:15px}
 .ws.vs td{width:50%}
-.basics h4{font-family:var(--sans);font-weight:700;text-transform:uppercase;font-size:16px;margin:18px 0 4px}
+.basics h3,.basics h4{font-family:var(--sans);font-weight:700;text-transform:uppercase;font-size:16px;margin:18px 0 4px}
 .basics p{margin:0}
 .audit{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px;font-size:15.5px;margin:6px 0}
 .audit div{display:flex;justify-content:space-between;border-bottom:1px solid var(--rule);padding:6px 0}
@@ -231,7 +231,7 @@ footer .fr{text-align:right;align-self:flex-end}
 .ideas{columns:2;column-gap:28px}
 .ideas li{break-inside:avoid}
 .ex{background:var(--teal-soft);border-left:6px solid var(--teal);border-radius:0 8px 8px 0;padding:12px 18px;margin:18px 0}
-.ex h4{font-family:var(--sans);font-weight:700;font-size:15.5px;margin-bottom:4px}
+.ex h3,.ex h4{font-family:var(--sans);font-weight:700;font-size:15.5px;margin-bottom:4px}
 .ex .ws{margin:0}
 .gethelp{background:var(--ink);color:var(--paper);border-left:6px solid var(--coral);border-radius:0 12px 12px 0;padding:20px 22px;margin-top:48px}
 .gethelp h3{font-family:var(--sans);color:var(--amber);font-size:20px;margin-bottom:6px}
@@ -324,19 +324,19 @@ html{scroll-padding-top:44px}
 <p class="fine">"Arousal" here means how switched-on your brain and body are, nothing more. The curve began with a 1908 experiment on mice,<sup class="ref" id="c2a"><a href="#ref-2" aria-label="Source 2">2</a></sup> and later researchers have questioned the evidence for using it on stress at work.<sup class="ref" id="c3a"><a href="#ref-3" aria-label="Source 3">3</a></sup> Treat it as a handy picture, not a law.</p>
 </section><section class="pg" id="signs-of-stress"><header class="pghead"><p class="kick">// Detection engineering</p><h2>Signs of<br>stress</h2><p class="hand" aria-hidden="true">your body logs <br>everything. read <br>the logs</p><p class="psub">Indicators of compromise for humans</p></header>
 <p>Under pressure, your body releases stress hormones like adrenaline and cortisol to get you ready to fight or run.<sup class="ref" id="c4a"><a href="#ref-4" aria-label="Source 4">4</a></sup> Brilliant for a two-hour incident. Not so good for a four-month project. Tick what you've noticed lately.</p>
-<div class="checks"><div><h4>In your body</h4><ul><li>Muscle aches and headaches</li><li>Sleep problems</li><li>Fatigue</li><li>Feeling sick, dizzy or faint</li><li>Existing health problems getting worse</li><li>Changes to your menstrual cycle</li></ul></div><div><h4>In how you behave</h4><ul><li>Eating too much or too little</li><li>Irritability or mood swings</li><li>Crying or feeling tearful</li><li>Unable to concentrate</li><li>Grinding teeth, clenching your jaw</li><li>Withdrawing from people</li></ul></div></div>
+<div class="checks"><div><h3>In your body</h3><ul><li>Muscle aches and headaches</li><li>Sleep problems</li><li>Fatigue</li><li>Feeling sick, dizzy or faint</li><li>Existing health problems getting worse</li><li>Changes to your menstrual cycle</li></ul></div><div><h3>In how you behave</h3><ul><li>Eating too much or too little</li><li>Irritability or mood swings</li><li>Crying or feeling tearful</li><li>Unable to concentrate</li><li>Grinding teeth, clenching your jaw</li><li>Withdrawing from people</li></ul></div></div>
 <p class="fine">Most of these signs are listed by Mind.<sup class="ref" id="c1b"><a href="#ref-1" aria-label="Source 1">1</a></sup></p>
-<div class="co t"><h4>Bored-out is real too</h4>Look at the left side of the curve. Weeks with nothing to do, such as waiting on clearances, sitting "on the bench" between projects, or a role that's gone quiet, can be just as draining as overwork.<sup class="ref" id="c5a"><a href="#ref-5" aria-label="Source 5">5</a></sup> Low motivation, lower confidence and worrying that you're not needed are all common there.</div>
+<div class="co t"><h3>Bored-out is real too</h3>Look at the left side of the curve. Weeks with nothing to do, such as waiting on clearances, sitting "on the bench" between projects, or a role that's gone quiet, can be just as draining as overwork.<sup class="ref" id="c5a"><a href="#ref-5" aria-label="Source 5">5</a></sup> Low motivation, lower confidence and worrying that you're not needed are all common there.</div>
 <div class="term inline"><span class="h"># box_breathing.sh · run when stress spikes</span><br>for i in 1..4: inhale 4s → hold 4s → exhale 4s → hold 4s<br><span class="h"># can ease anxiety · works mid-call · nobody will notice</span></div>
 <p class="fine">In a small trial, five minutes of box breathing a day eased anxiety and lifted mood. It didn't lower resting heart rate.<sup class="ref" id="c6a"><a href="#ref-6" aria-label="Source 6">6</a></sup></p>
 <div class="co y"><b class=lab>Pattern, not panic.</b> One bad night isn't a breach. Several signs sticking around for weeks is worth acting on.</div>
 </section><section class="pg" id="what-is-anxiety"><header class="pghead"><p class="kick">// Part 1 · Stress &amp; anxiety</p><h2>What is<br>anxiety?</h2><p class="hand" aria-hidden="true">a false positive <br>still feels real</p><p class="psub">When the alarm keeps ringing after the threat has gone</p></header>
 <blockquote class="def">A psychological and physical response involving persistent worry, fear or unease, often out of proportion to the situation or without a clear trigger.<sup class="ref" id="c4b"><a href="#ref-4" aria-label="Source 4">4</a></sup></blockquote>
 <p>Anxiety isn't always a medical condition. But ongoing or intense anxiety can be part of an anxiety disorder, such as generalised anxiety disorder (GAD), which deserves a professional assessment.</p>
-<div class="checks"><div><h4>In your body</h4><ul><li>A churning stomach</li><li>Sleep problems</li><li>Faster breathing</li><li>Fast, thumping or irregular heartbeat</li><li>Panic attacks</li><li>Restless, can't sit still</li></ul></div><div><h4>In your mind</h4><ul><li>Tense, nervous, can't relax</li><li>Low mood</li><li>Constant need for reassurance</li><li>Worrying people are upset with you</li><li>Rumination</li><li>Worrying about what might happen</li></ul></div></div>
+<div class="checks"><div><h3>In your body</h3><ul><li>A churning stomach</li><li>Sleep problems</li><li>Faster breathing</li><li>Fast, thumping or irregular heartbeat</li><li>Panic attacks</li><li>Restless, can't sit still</li></ul></div><div><h3>In your mind</h3><ul><li>Tense, nervous, can't relax</li><li>Low mood</li><li>Constant need for reassurance</li><li>Worrying people are upset with you</li><li>Rumination</li><li>Worrying about what might happen</li></ul></div></div>
 <p class="fine">Most of these signs are listed by Mind.<sup class="ref" id="c7a"><a href="#ref-7" aria-label="Source 7">7</a></sup></p>
 <div class="co d"><b class=lab>Panic attack:</b> a sudden wave of intense fear with strong physical reactions when there's no real danger. It can feel like losing control or a heart attack. If you're ever unsure whether it's panic or your heart, get medical help.</div>
-<div class="co t"><h4>Grounding: the 5-4-3-2-1 scan</h4>When anxiety spirals, slowly name what's around you: <b>5</b> things you can see (a mug, a window, your keyboard), <b>4</b> things you can touch (your feet on the floor, the chair at your back), <b>3</b> things you can hear (a laptop fan, traffic, your breathing), <b>2</b> things you can smell (coffee, soap) and <b>1</b> thing you can taste (a sip of water). It pulls your attention back into the present.<sup class="ref" id="c8a"><a href="#ref-8" aria-label="Source 8">8</a></sup></div>
+<div class="co t"><h3>Grounding: the 5-4-3-2-1 scan</h3>When anxiety spirals, slowly name what's around you: <b>5</b> things you can see (a mug, a window, your keyboard), <b>4</b> things you can touch (your feet on the floor, the chair at your back), <b>3</b> things you can hear (a laptop fan, traffic, your breathing), <b>2</b> things you can smell (coffee, soap) and <b>1</b> thing you can taste (a sip of water). It pulls your attention back into the present.<sup class="ref" id="c8a"><a href="#ref-8" aria-label="Source 8">8</a></sup></div>
 <p style="font-size:16px"><b>Rumination:</b> replaying a bad experience or situation over and over, like a failed exploit stuck in a loop.</p>
 </section><section class="pg" id="why-cyber-is-exposed"><header class="pghead"><p class="kick">// Threat intelligence</p><h2>Why cyber<br>is exposed</h2><p class="hand" aria-hidden="true">attackers need to <br>get lucky once. <br>you know the rest</p><p class="psub">Stress and anxiety threat actors in our industry</p></header>
 <div class="sevs">
@@ -348,8 +348,8 @@ html{scroll-padding-top:44px}
 <div class="sev"><h3>Organisational pressure <span class="badge b-med">MEDIUM</span></h3><p>Conflicting priorities: strong security without disrupting the business, on a tight budget, explained to non-technical stakeholders.</p></div>
 </div>
 <p class="fine" style="margin-bottom:14px">The examples and severity ratings come from my own experience. In ISACA's 2026 survey of more than 1,800 cyber security professionals, 68% said their role had become more stressful over the past five years. The top reasons were a more complex threat landscape, unrealistic expectations or too much work, and work–life balance.<sup class="ref" id="c9a"><a href="#ref-9" aria-label="Source 9">9</a></sup></p>
-<div class="co y"><b class=lab>None of this means you're in the wrong job.</b> It means the job has real hazards, and hazards need controls.</div></section><section class="pg" id="organise-your-time"><header class="pghead"><p class="kick">// Coping strategy 01</p><h2>Organise<br>your time</h2><p class="hand" aria-hidden="true">your brain is not <br>a multi-threaded <br>process</p><p class="psub">Scheduling is a security control</p></header><ol class="steps"><li><span class="num">1</span><div><h4>Find your best time of day</h4><p>Do high-focus work when you're most alert: mornings if you're a morning person, evenings if you're not.</p></div></li><li><span class="num">2</span><div><h4>List and rank your tasks</h4><p>Most important first. Timetable when you'll tackle each one. Ask a manager or colleague to help prioritise, and postpone what isn't urgent.</p></div></li><li><span class="num">3</span><div><h4>Don't take on too much at once</h4><p>Fewer tasks, each done well, beats ten tasks done badly in parallel.</p></div></li><li><span class="num">4</span><div><h4>Take regular breaks, keep a steady pace</h4><p>Hard to do when stressed. That's exactly when it helps most.</p></div></li><li><span class="num">5</span><div><h4>Ask someone to help!</h4><p>Delegating frees time for the tasks that are actually causing the stress. Asking isn't weakness, it's load balancing.</p></div></li></ol>
-<div class="box"><h4>Why it works</h4><ul class="ticks"><li>gives a sense of control</li><li>prevents last-minute pressure</li><li>keeps focus on what matters</li><li>protects work–life balance</li><li>reduces mental overload</li></ul></div>
+<div class="co y"><b class=lab>None of this means you're in the wrong job.</b> It means the job has real hazards, and hazards need controls.</div></section><section class="pg" id="organise-your-time"><header class="pghead"><p class="kick">// Coping strategy 01</p><h2>Organise<br>your time</h2><p class="hand" aria-hidden="true">your brain is not <br>a multi-threaded <br>process</p><p class="psub">Scheduling is a security control</p></header><ol class="steps"><li><span class="num">1</span><div><h3>Find your best time of day</h3><p>Do high-focus work when you're most alert: mornings if you're a morning person, evenings if you're not.</p></div></li><li><span class="num">2</span><div><h3>List and rank your tasks</h3><p>Most important first. Timetable when you'll tackle each one. Ask a manager or colleague to help prioritise, and postpone what isn't urgent.</p></div></li><li><span class="num">3</span><div><h3>Don't take on too much at once</h3><p>Fewer tasks, each done well, beats ten tasks done badly in parallel.</p></div></li><li><span class="num">4</span><div><h3>Take regular breaks, keep a steady pace</h3><p>Hard to do when stressed. That's exactly when it helps most.</p></div></li><li><span class="num">5</span><div><h3>Ask someone to help!</h3><p>Delegating frees time for the tasks that are actually causing the stress. Asking isn't weakness, it's load balancing.</p></div></li></ol>
+<div class="box"><h3>Why it works</h3><ul class="ticks"><li>gives a sense of control</li><li>prevents last-minute pressure</li><li>keeps focus on what matters</li><li>protects work–life balance</li><li>reduces mental overload</li></ul></div>
 <p class="fine">A review of 158 studies linked good time management with better wellbeing and less distress.<sup class="ref" id="c10a"><a href="#ref-10" aria-label="Source 10">10</a></sup></p>
 <h3 class="mini">Today's top three</h3><div class="fill"><div class="ln"><span class="num steps-num" style="width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;font-family:var(--sans);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center">1</span></div><div class="ln"><span class="num steps-num" style="width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;font-family:var(--sans);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center">2</span></div><div class="ln"><span class="num steps-num" style="width:24px;height:24px;border-radius:50%;background:var(--teal);color:#fff;font-family:var(--sans);font-weight:700;font-size:12px;display:flex;align-items:center;justify-content:center">3</span></div></div></section><section class="pg" id="identify-your-triggers"><header class="pghead"><p class="kick">// Coping strategy 02</p><h2>Identify your<br>triggers</h2><p class="hand" aria-hidden="true">you can't detect <br>what you don't log</p><p class="psub">Awareness is the first step to control</p></header>
 <p>Knowing what sets you off lets you anticipate problems and prepare, even when you can't avoid the situation.</p>
@@ -358,13 +358,13 @@ html{scroll-padding-top:44px}
 <table class="ws blank"><thead><tr><th>When</th><th>What happened</th><th>In my control?</th><th>What helped</th></tr></thead><tbody><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
 </section><section class="pg" id="dont-forget-the-basics"><header class="pghead"><p class="kick">// Coping strategy 03 · Baseline hardening</p><h2>Don't forget<br>the basics</h2><p class="hand" aria-hidden="true">sleep is not <br>a vulnerability</p><p class="psub">Boring controls that block most attacks</p></header>
 <div class="basics">
-<h4>01 · Eat right</h4><p>Regular meals stop your blood sugar dropping, which can leave you tired and irritable.<sup class="ref" id="c11a"><a href="#ref-11" aria-label="Source 11">11</a></sup> Eat them away from the keyboard.</p>
-<h4>02 · Exercise</h4><p>Physical activity reduces stress and clears your head. Even a 10-minute walk counts.<sup class="ref" id="c12a"><a href="#ref-12" aria-label="Source 12">12</a></sup></p>
-<h4>03 · Sleep right</h4><p>Quality sleep restores your mind and builds resilience. Most adults need 7–9 hours.<sup class="ref" id="c13a"><a href="#ref-13" aria-label="Source 13">13</a></sup> Screens off before bed helps.</p>
-<h4>04 · Speak to someone</h4><p>Sharing how you feel eases the load. Friends, family, a colleague you trust.</p>
-<h4>05 · Seek professional advice</h4><p>A GP or therapist can give you proper tools. You don't need to wait until it's a crisis.</p>
+<h3>01 · Eat right</h3><p>Regular meals stop your blood sugar dropping, which can leave you tired and irritable.<sup class="ref" id="c11a"><a href="#ref-11" aria-label="Source 11">11</a></sup> Eat them away from the keyboard.</p>
+<h3>02 · Exercise</h3><p>Physical activity reduces stress and clears your head. Even a 10-minute walk counts.<sup class="ref" id="c12a"><a href="#ref-12" aria-label="Source 12">12</a></sup></p>
+<h3>03 · Sleep right</h3><p>Quality sleep restores your mind and builds resilience. Most adults need 7–9 hours.<sup class="ref" id="c13a"><a href="#ref-13" aria-label="Source 13">13</a></sup> Screens off before bed helps.</p>
+<h3>04 · Speak to someone</h3><p>Sharing how you feel eases the load. Friends, family, a colleague you trust.</p>
+<h3>05 · Seek professional advice</h3><p>A GP or therapist can give you proper tools. You don't need to wait until it's a crisis.</p>
 </div>
-<div class="co d"><h4>Alcohol &amp; nicotine: a false patch</h4>They feel like relief in the moment, but they can create a cycle of dependency. Nicotine withdrawal raises anxiety,<sup class="ref" id="c14a"><a href="#ref-14" aria-label="Source 14">14</a></sup> and too much alcohol disrupts sleep and lowers mood.<sup class="ref" id="c15a"><a href="#ref-15" aria-label="Source 15">15</a></sup> Over time both can make stress, anxiety and depression worse.</div>
+<div class="co d"><h3>Alcohol &amp; nicotine: a false patch</h3>They feel like relief in the moment, but they can create a cycle of dependency. Nicotine withdrawal raises anxiety,<sup class="ref" id="c14a"><a href="#ref-14" aria-label="Source 14">14</a></sup> and too much alcohol disrupts sleep and lowers mood.<sup class="ref" id="c15a"><a href="#ref-15" aria-label="Source 15">15</a></sup> Over time both can make stress, anxiety and depression worse.</div>
 <h3 class="mini">This week's baseline audit</h3>
 <div class="audit"><div><i style="font-style:normal"><b>Eating</b> regular meals</i> <span>○○○○○</span></div><div><i style="font-style:normal"><b>Moving</b> most days</i> <span>○○○○○</span></div><div><i style="font-style:normal"><b>Sleeping</b> enough</i> <span>○○○○○</span></div><div><i style="font-style:normal"><b>Talking</b> to someone</i> <span>○○○○○</span></div></div></section>
 <section class="pg" id="stress-faq"><header class="pghead"><p class="kick">// FAQ</p><h2>Stress &amp; anxiety <br>questions</h2><p class="hand" aria-hidden="true">no question is <br>a false positive</p><p class="psub">Quick answers to what people ask most</p></header>
