@@ -2,6 +2,7 @@
 order: 1
 slug: box-breathing
 title: Box breathing before a difficult client call
+seo_title: Box Breathing Before a Difficult Client Call
 highlight: difficult client call
 topic: Stress & anxiety
 summary: A one-minute exercise for the moment before you unmute.
@@ -11,7 +12,8 @@ guide_text: Box breathing is one of the tools in Part 1, along with the signs of
 guide_link: /stress-and-anxiety/
 guide_button: Read Stress & anxiety
 related: five-senses-scan, tell-your-manager
-status: draft
+published: 2026-12-28
+updated: 2026-12-28
 ---
 
 The call starts in five minutes. You're about to tell a client that their new platform has a critical finding, a week before launch. Your heart is thumping, your shoulders are up by your ears, and you've already rehearsed the argument three times.

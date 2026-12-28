@@ -4,11 +4,16 @@ Run from the repo root:  python3 _blog/build.py [preview.html]
 Needs:                   pip install markdown
 
 Writes blog/index.html and blog/<slug>/index.html. With a file name, it also
-writes one self-contained page holding every draft, for viewing offline.
+writes one self-contained page holding every post, for viewing offline.
 GitHub Pages ignores folders that start with an underscore.
+
+For a new post: add its markdown file, run this, then add the address to
+sitemap.xml and put the card on the homepage.
 """
 import base64
+import datetime
 import html
+import json
 import pathlib
 import re
 import sys
@@ -18,6 +23,11 @@ import markdown
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent
 FEATURED = "box-breathing"
+SITE = "https://selfpwning.com"
+AUTHOR = {"@type": "Person", "@id": f"{SITE}/#sam", "name": "Sam Macdonald", "url": f"{SITE}/about/"}
+IMAGE_ALT = "Self Pwning field guide cover with the text: A free field guide to stress, anxiety, burnout and imposter syndrome in cyber security. selfpwning.com"
+BLOG_TITLE = "Mental Health Blog for Cyber Security: Coping Tips"
+BLOG_TEXT = "Short, practical coping tips for people in cyber security, covering stress, anxiety, burnout and imposter syndrome. Written by Sam Macdonald."
 
 
 def esc(text):
@@ -83,7 +93,23 @@ put(a[0]+(z[0]-a[0])*f,a[1]+(z[1]-a[1])*f);n.textContent=Math.floor(t%4)+1;c.tex
 b.addEventListener("click",function(){if(start)return reset();start=performance.now();b.textContent="Stop";raf=requestAnimationFrame(tick)});
 })();</script>"""
 
-SHARE = '<button type="button" class="btn ghost"><svg class="ic" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12V2.5M6.5 5.5 10 2l3.5 3.5M5 9H4v8.5h12V9h-1"/></svg>Share this post</button>'
+def share(p):
+    return f"""<button type="button" class="btn ghost js-share" data-url="{SITE}/blog/{p['slug']}/?ref=share" data-title="{esc(p['title'])}" data-text="{esc(p['summary'])}" hidden><svg class="ic" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12V2.5M6.5 5.5 10 2l3.5 3.5M5 9H4v8.5h12V9h-1"/></svg><span class="lbl">Share this post</span></button><span class="sr js-share-status" role="status"></span>"""
+
+
+SHARE_JS = """<script>(function(){
+var b=document.querySelector(".js-share");if(!b)return;
+var l=b.querySelector(".lbl"),s=document.querySelector(".js-share-status"),t=l.textContent,timer;
+var url=b.dataset.url;
+var phone=navigator.share&&matchMedia("(pointer:coarse)").matches;
+if(!phone&&!navigator.clipboard)return;
+b.hidden=false;
+function say(m,ok){b.style.minWidth=b.offsetWidth+"px";l.textContent=s.textContent=m;b.classList.toggle("done",ok);clearTimeout(timer);
+timer=setTimeout(function(){l.textContent=t;s.textContent="";b.classList.remove("done")},3000)}
+b.addEventListener("click",function(){
+if(phone){navigator.share({title:b.dataset.title,text:b.dataset.text,url:url}).catch(function(){});return}
+navigator.clipboard.writeText(url).then(function(){say("Link copied",true)},function(){say("Couldn't copy",false)})});
+})();</script>"""
 
 FOOT = """<footer>
   <div class="wrap">
@@ -100,27 +126,115 @@ FOOT = """<footer>
 </footer>"""
 
 
-def page(title, description, path, body, script=""):
+def day(text):
+    d = datetime.date.fromisoformat(text)
+    return f"{d.day} {d:%B %Y}"
+
+
+def page(title, description, path, kind, data, body, script=""):
+    url = SITE + path
+    data = json.dumps({"@context": "https://schema.org", "@graph": data}, ensure_ascii=False).replace("</", "<\\/")
+    title, description = esc(title), esc(description)
     return f"""<!doctype html>
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- DRAFT, built by _blog/build.py. Before launch: remove noindex, add share tags, structured data, analytics and the share button's script. -->
-<meta name="robots" content="noindex">
-<title>{esc(title)} · Self Pwning</title>
-<meta name="description" content="{esc(description)}">
-<link rel="canonical" href="https://selfpwning.com{path}">
+<!-- Built by _blog/build.py. Edit the markdown in _blog, not this file. -->
+<title>{title}</title>
+<meta name="description" content="{description}">
+<meta name="author" content="Sam Macdonald">
+<link rel="canonical" href="{url}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="{kind}">
+<meta property="og:site_name" content="Self Pwning">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{description}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE}/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{IMAGE_ALT}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="{IMAGE_ALT}">
 <meta name="theme-color" content="#1b2230">
+<script type="application/ld+json">{data}</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/archivo-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/blog.css">
+<script data-goatcounter="https://selfpwn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 {body}{script}
 </body>
 </html>
 """
+
+
+def crumbs(*steps):
+    steps = [("Self Pwning", "/"), ("Blog", "/blog/"), *steps]
+    return {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {"@type": "ListItem", "position": n, "name": name, "item": SITE + path} for n, (name, path) in enumerate(steps, 1)
+        ],
+    }
+
+
+def post_data(p):
+    url = f"{SITE}/blog/{p['slug']}/"
+    return [
+        {
+            "@type": "BlogPosting",
+            "@id": url + "#post",
+            "headline": p["title"],
+            "description": p["description"],
+            "url": url,
+            "mainEntityOfPage": url,
+            "inLanguage": "en-GB",
+            "author": AUTHOR,
+            "publisher": {"@id": f"{SITE}/#sam"},
+            "isPartOf": {"@id": f"{SITE}/blog/#blog"},
+            "image": f"{SITE}/assets/og.jpg",
+            "datePublished": p["published"],
+            "dateModified": p["updated"],
+            "articleSection": p["topic"],
+            "isAccessibleForFree": True,
+            "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+        },
+        crumbs((p["title"], f"/blog/{p['slug']}/")),
+    ]
+
+
+def list_data(posts):
+    return [
+        {
+            "@type": "Blog",
+            "@id": f"{SITE}/blog/#blog",
+            "name": "Self Pwning blog",
+            "description": BLOG_TEXT,
+            "url": f"{SITE}/blog/",
+            "inLanguage": "en-GB",
+            "author": AUTHOR,
+            "publisher": {"@id": f"{SITE}/#sam"},
+            "isPartOf": {"@id": f"{SITE}/#website"},
+            "blogPost": [
+                {
+                    "@type": "BlogPosting",
+                    "@id": f"{SITE}/blog/{p['slug']}/#post",
+                    "headline": p["title"],
+                    "url": f"{SITE}/blog/{p['slug']}/",
+                    "datePublished": p["published"],
+                }
+                for p in posts
+            ],
+        },
+        crumbs(),
+    ]
 
 
 def bar(href, label):
@@ -162,11 +276,11 @@ def post_body(p, posts):
   <p class="tag">// {esc(p['topic'])}</p>
   <h1>{keep(title)}</h1>
   <p class="lede">{keep(esc(p['summary']))}</p>
-  <p class="meta">By <a href="/about/">Sam Macdonald</a> · {p['minutes']} min read</p>
+  <p class="meta">By <a href="/about/">Sam Macdonald</a> · <time datetime="{p['published']}">{day(p['published'])}</time> · {p['minutes']} min read</p>
 </div></header>
 <main><div class="wrap"><article class="doc">
 {body_html(p)}
-<div class="next"><h2>{esc(p['guide_title'])}</h2><p>{esc(p['guide_text'])}</p><div class="cta"><a class="btn primary" href="{p['guide_link']}">{esc(p['guide_button'])}</a>{SHARE}</div></div>
+<div class="next"><h2>{esc(p['guide_title'])}</h2><p>{esc(p['guide_text'])}</p><div class="cta"><a class="btn primary" href="{p['guide_link']}">{esc(p['guide_button'])}</a>{share(p)}</div></div>
 <div class="gethelp" role="note"><h2>Need to talk now?</h2><p>If you’re in immediate danger, call your local emergency number: 999 (UK) · 911 (US/Canada) · 112 (EU) · 000 (Australia). For free, confidential support, see the <a href="/#help">helplines on the home page</a>.</p></div>
 <p class="disc">Not medical advice. This blog is written by a security person, not a mental health professional. If you’re struggling, talk to a GP, doctor or therapist.</p>
 <h2>More tips</h2>
@@ -223,13 +337,13 @@ def main():
     posts = load()
     (ROOT / "blog").mkdir(exist_ok=True)
     (ROOT / "blog/index.html").write_text(
-        page("Coping Tips for Cyber Security", "Short, practical coping techniques for stress, burnout and imposter syndrome in cyber security.", "/blog/", list_body(posts))
+        page(BLOG_TITLE, BLOG_TEXT, "/blog/", "website", list_data(posts), list_body(posts))
     )
     for p in posts:
         folder = ROOT / "blog" / p["slug"]
         folder.mkdir(exist_ok=True)
-        script = TIMER_JS if "{{timer}}" in p["body"] else ""
-        (folder / "index.html").write_text(page(p["title"], p["description"], f"/blog/{p['slug']}/", post_body(p, posts), script))
+        script = (TIMER_JS if "{{timer}}" in p["body"] else "") + SHARE_JS
+        (folder / "index.html").write_text(page(p["seo_title"], p["description"], f"/blog/{p['slug']}/", "article", post_data(p), post_body(p, posts), script))
         print(f"{p['slug']}: {p['minutes']} min")
     if len(sys.argv) > 1:
         pathlib.Path(sys.argv[1]).write_text(preview(posts))

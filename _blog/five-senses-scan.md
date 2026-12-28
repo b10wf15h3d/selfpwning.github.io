@@ -2,6 +2,7 @@
 order: 2
 slug: five-senses-scan
 title: The 5-4-3-2-1 scan for a racing mind
+seo_title: The 5-4-3-2-1 Grounding Technique for a Racing Mind
 highlight: racing mind
 topic: Stress & anxiety
 summary: Use your five senses to come back to the room when the what-ifs take over.
@@ -11,7 +12,8 @@ guide_text: Part 1 of the guide covers what anxiety is, the signs to look for, a
 guide_link: /stress-and-anxiety/#what-is-anxiety
 guide_button: Read about anxiety
 related: box-breathing, colleague-test
-status: draft
+published: 2026-12-28
+updated: 2026-12-28
 ---
 
 It's an hour into an incident. You're waiting for logs, there's nothing to do for ten minutes, and your head fills the gap. What if they're still in? What if I missed it last week? What if this ends up being my fault?

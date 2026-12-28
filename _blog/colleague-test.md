@@ -2,6 +2,7 @@
 order: 6
 slug: colleague-test
 title: The colleague test for imposter thoughts
+seo_title: The Colleague Test for Imposter Syndrome Thoughts
 highlight: imposter thoughts
 topic: Imposter syndrome
 summary: If you wouldn't say it to a teammate, it isn't a fair thing to say to yourself.
@@ -11,7 +12,8 @@ guide_text: Part 3 of the guide covers why imposter syndrome thrives in security
 guide_link: /imposter-syndrome/
 guide_button: Read Imposter syndrome
 related: cookie-jar, five-senses-scan
-status: draft
+published: 2026-12-28
+updated: 2026-12-28
 ---
 
 Your report comes back from QA with 14 comments. Before you've read the first one, you've decided what they mean: they've worked out you're not good enough.

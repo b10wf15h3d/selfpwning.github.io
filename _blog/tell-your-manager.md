@@ -2,6 +2,7 @@
 order: 4
 slug: tell-your-manager
 title: How to tell your manager you're burning out
+seo_title: How to Tell Your Manager You're Burning Out
 highlight: burning out
 topic: Burnout
 summary: What to say, what to ask for, and how to prepare when you're running on empty.
@@ -11,7 +12,8 @@ guide_text: Part 2 of the guide covers the signs, how burnout differs from stres
 guide_link: /burnout/
 guide_button: Read Burnout
 related: burnout-go-bag, box-breathing
-status: draft
+published: 2026-12-28
+updated: 2026-12-28
 ---
 
 You'd raise a server running at 100% for three months without thinking twice. Saying the same about yourself is much harder. You might worry it'll sound like an excuse, or that you'll be left off the next interesting project.

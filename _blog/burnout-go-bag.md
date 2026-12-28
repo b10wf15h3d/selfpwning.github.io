@@ -2,6 +2,7 @@
 order: 3
 slug: burnout-go-bag
 title: Pack your burnout go-bag
+seo_title: Pack Your Burnout Go-Bag: A 10-Minute Guide
 highlight: go-bag
 topic: Burnout
 summary: Ten minutes now, so there's something ready to help when you're running low.
@@ -11,7 +12,8 @@ guide_text: Part 2 of the guide has a blank go-bag to fill in, more ideas to ste
 guide_link: /burnout/#burnout-go-bag
 guide_button: See the go-bag page
 related: tell-your-manager, cookie-jar
-status: draft
+published: 2026-12-28
+updated: 2026-12-28
 ---
 
 Incident responders keep a bag packed because 3am is a bad time to go looking for a cable. The same goes for you. When you're worn out, "do something nice for yourself" is one more decision you haven't got the energy to make.

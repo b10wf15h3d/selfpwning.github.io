@@ -2,6 +2,7 @@
 order: 5
 slug: cookie-jar
 title: Start a cookie jar for your wins
+seo_title: The Cookie Jar Method for Imposter Syndrome
 highlight: your wins
 topic: Imposter syndrome
 summary: Collect the evidence now, so you have it ready when the doubt turns up.
@@ -11,7 +12,8 @@ guide_text: Part 3 of the guide has a cookie jar to fill in, and the BS list for
 guide_link: /imposter-syndrome/
 guide_button: Read Imposter syndrome
 related: colleague-test, burnout-go-bag
-status: draft
+published: 2026-12-28
+updated: 2026-12-28
 ---
 
 Ask someone in security about their last mistake and they'll give you the date, the ticket number and what they should have done. Ask about their last win and there's a long pause.
