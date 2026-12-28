@@ -18,7 +18,9 @@ The call starts in five minutes. You're about to tell a client that their new pl
 
 You can't control how they'll take it. You can slow your breathing down before you join, and box breathing is an easy way to do that.
 
-{{sam: Swap the scene above for a real call of yours, with no client details. What did it feel like just before you joined?}}
+{{me: Before my own calls | No one likes bad news, especially when they're paying a lot of money to receive it. Staying as calm as I can helps me deliver it with confidence, and I've found that clients are more receptive when I do.
+
+You can't control how someone will respond, though, and their emotions aren't a reflection on you as a person. Unfortunately, the messenger sometimes gets shot.}}
 
 {{timer}}
 

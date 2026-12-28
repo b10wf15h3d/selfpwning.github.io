@@ -18,7 +18,11 @@ You'd raise a server running at 100% for three months without thinking twice. Sa
 
 But if work is the cause, your manager is often the person who can change it, and they can't fix what they don't know about.
 
-{{sam: Have you had this conversation, from either side? One honest line about how it went would help people more than any script.}}
+{{me: When I had this chat | After several months of back-to-back API engagements, I was losing my enthusiasm and my reporting deadlines were starting to slip. It was only a matter of time before our engagement manager noticed, and then it would have been a very different conversation.
+
+A problem shared is a problem halved, so I reached out and explained the situation and how I felt. We agreed that I'd finish my current engagement and its report. My next one would be reassigned, and I'd move to other duties until they found a way to involve me in a wider range of testing.
+
+I learnt that suffering in silence doesn't do your mind any good. I can't guarantee you'll get the same response, though.}}
 
 ## Before you talk
 

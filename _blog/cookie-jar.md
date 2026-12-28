@@ -20,7 +20,11 @@ It's hard to argue with the voice that says you're a fraud when it has all the e
 
 The idea comes from David Goggins' book *Can't Hurt Me*. He uses memories of hard things he's got through to keep going. You can use the same trick for a tough week at work.
 
-{{sam: What's one cookie in your own jar? Your first talk at Elbsides, maybe?}}
+{{me: What's in my jar | This is by far my favourite technique for imposter syndrome. I've given many talks, but I still really struggle when I arrive at the venue. My inner voice screams things like "You don't belong here!" and "No one cares what you're about to say."
+
+That's when I reach into my cookie jar. In mine, I keep a list of every talk I've given, and I remember the positive feedback I got after each one.
+
+I also made a physical one from wooden bricks and a shadow box. I keep it at home for the other times I need to answer that inner voice.}}
 
 ## What counts as a cookie?
 

@@ -18,7 +18,13 @@ It's an hour into an incident. You're waiting for logs, there's nothing to do fo
 
 None of those questions has an answer yet, so your mind keeps running them. The 5-4-3-2-1 scan gives it something else to do. You go through your senses one at a time and name what's actually around you.
 
-{{sam: When does your head race like this? A sentence about a real moment would work well here.}}
+{{me: When my mind raced | I wish I'd had this in my toolbox back then, because it would have really helped.
+
+To set the scene: it's the week before Christmas, and I'm running a scan on a web application in production. A non-destructive scan, or so I thought. Then I get a 500 Internal Server Error. I refresh the page again and again, before gritting my teeth and calling the client.
+
+While I'm waiting for them to find the root cause, my mind is racing. How many thousands of pounds are they losing right now? Will I need to look for a new job in the new year?
+
+Long story short, it was an internal DNS issue, unrelated to anything I was doing. It's always DNS!}}
 
 ## Run the scan
 

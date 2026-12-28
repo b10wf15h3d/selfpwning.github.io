@@ -47,7 +47,7 @@ def load():
     for path in HERE.glob("*.md"):
         _, front, body = path.read_text().split("---\n", 2)
         post = dict(line.split(": ", 1) for line in front.strip().splitlines())
-        words = len(re.sub(r"\{\{.*?\}\}", "", body).split())
+        words = len(re.sub(r"\{\{timer\}\}", "", body).split())
         post.update(body=body, minutes=max(1, round(words / 220)))
         posts.append(post)
     return sorted(posts, key=lambda p: int(p["order"]))
@@ -133,15 +133,15 @@ def card(p, level):
 
 def body_html(p):
     text = p["body"].replace("{{timer}}", "TIMERBLOCK")
-    text = re.sub(r"\{\{sam: (.*?)\}\}", r'<div class="yours" markdown="1"><b>Sam, your turn:</b> \1</div>', text, flags=re.S)
     # {{me: Handwritten label | What Sam says}}
-    text = re.sub(
-        r"\{\{me: (.*?) \| (.*?)\}\}",
-        r'<aside class="me" markdown="1"><img src="/assets/sam.webp" width="380" height="380" alt="Sam Macdonald"><div markdown="1"><p class="hi">\1</p>\n\n\2\n\n</div></aside>',
-        text,
-        flags=re.S,
-    )
-    out = markdown.markdown(text, extensions=["tables", "md_in_html"])
+    note = re.search(r"\{\{me: (.*?) \| (.*?)\}\}", text, re.S)
+    if note:
+        text = text.replace(note[0], "NOTEBLOCK")
+    out = markdown.markdown(text, extensions=["tables"])
+    if note:
+        said = f'<p class="hi">{note[1]}</p>\n{markdown.markdown(note[2])}'
+        photo = '<img src="/assets/sam.webp" width="380" height="380" alt="Sam Macdonald">'
+        out = out.replace("<p>NOTEBLOCK</p>", f'<aside class="me">{photo}<div>{said}</div></aside>')
     out = keep(smart(out))
     out = out.replace("<p>TIMERBLOCK</p>", TIMER)
     out = out.replace("<ol>", '<ol class="steps">').replace("<ul>", '<ul class="chev">')

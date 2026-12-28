@@ -20,7 +20,9 @@ Now imagine the same report belonged to the person next to you. You'd tell them 
 
 It's the same report and the same 14 comments. You were only fair to one of you.
 
-{{sam: Which of these thoughts have you had? One line about it, and what you'd say to a teammate now, would fit here.}}
+{{me: When it was my report | Hands up if you like writing reports 👋🏻 Yes, I thought so. I've almost lost a keyboard or two when mine came back from QA, with comment after comment about grammar and syntax, and confusion over why my medium-severity finding was now a low!
+
+If I were giving that feedback to a colleague, I'd say: "Good report. Our clients like us to deliver it in a particular format, and we rate outdated JavaScript libraries as a low unless you can exploit an associated CVE."}}
 
 ## How to run the test
 

@@ -18,7 +18,12 @@ Incident responders keep a bag packed because 3am is a bad time to go looking fo
 
 A burnout go-bag is a list you write while you're feeling all right. It holds small things that reliably make you feel more human. When you're running low, you don't have to think. You pick one and do it.
 
-{{sam: What's in your own go-bag? Two or three real things would make this post yours.}}
+{{me: What's in my bag | I keep a few things in my go-bag for when I'm feeling, well, urgh:
+
+- I call my mum on a Wednesday at 5pm.
+- I listen to the *Hacker and the Fed* podcast every week. I try to stick to positive podcasts.
+- I try to walk 5 km a day, because fresh air clears my head.
+- I put on some country music. I love my rap, but it's not ideal when I'm in a foul mood, or I may gain unnecessary confidence with the boss afterwards 😂}}
 
 ## Pack it in 10 minutes
 
@@ -28,7 +33,7 @@ A burnout go-bag is a list you write while you're feeling all right. It holds sm
 4. **Remove the hurdles.** Put the trainers by the door, save the playlist, buy the snacks.
 5. **Put it where you'll see it.** That could be a note on your phone's home screen, or a card by your desk.
 
-## An example
+## Another example, sorted by time
 
 This one is made up, to show the level of detail that helps.
 
