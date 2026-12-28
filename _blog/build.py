@@ -134,6 +134,13 @@ def card(p, level):
 def body_html(p):
     text = p["body"].replace("{{timer}}", "TIMERBLOCK")
     text = re.sub(r"\{\{sam: (.*?)\}\}", r'<div class="yours" markdown="1"><b>Sam, your turn:</b> \1</div>', text, flags=re.S)
+    # {{me: Handwritten label | What Sam says}}
+    text = re.sub(
+        r"\{\{me: (.*?) \| (.*?)\}\}",
+        r'<aside class="me" markdown="1"><img src="/assets/sam.webp" width="380" height="380" alt="Sam Macdonald"><div markdown="1"><p class="hi">\1</p>\n\n\2\n\n</div></aside>',
+        text,
+        flags=re.S,
+    )
     out = markdown.markdown(text, extensions=["tables", "md_in_html"])
     out = keep(smart(out))
     out = out.replace("<p>TIMERBLOCK</p>", TIMER)

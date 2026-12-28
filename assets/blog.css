@@ -98,6 +98,13 @@ h2{font-family:var(--sans);font-weight:900;text-transform:uppercase;font-size:cl
 .cmp th{font-family:var(--mono);font-size:13px;color:var(--grey);text-align:left;padding:8px 12px 8px 0;border-bottom:2px solid var(--ink)}
 .cmp td{padding:11px 12px 11px 0;border-bottom:1px solid var(--rule);vertical-align:top}
 .cmp td:first-child{width:42%}
+/* a word from Sam, in the first person */
+.me{display:grid;grid-template-columns:84px minmax(0,1fr);gap:22px;align-items:center;background:var(--card);border:1.5px solid var(--ink);border-radius:12px;padding:22px 24px;margin:32px 0}
+.me img{width:84px;height:84px;border-radius:50%;border:3px solid var(--amber)}
+.me .hi{font-family:Hand,cursive;font-weight:500;font-size:29px;line-height:1.05;color:#bf4329;margin:0 0 6px}
+.me p{margin:0;font-size:18px}
+.me p+p+p{margin-top:10px}
+@media (max-width:520px){.me{grid-template-columns:60px minmax(0,1fr);gap:16px;padding:18px;align-items:start}.me img{width:60px;height:60px}.me p{font-size:17px}}
 /* note to Sam in the drafts: remove before launch */
 .yours{border:2px dashed #b98a12;border-radius:8px;padding:14px 18px;margin:24px 0;font-family:var(--sans);font-weight:500;font-size:16px;line-height:1.5}
 .yours p{margin:0}
