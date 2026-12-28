@@ -125,6 +125,11 @@ section.block.why{padding-top:0}
 .all-src{font-family:var(--mono);font-size:14px;font-weight:700;color:var(--teal)}
 @media (max-width:860px){.why-grid{grid-template-columns:1fr}}
 
+/* latest tips */
+section.block.tips{padding-top:0}
+.tips .part h3{line-height:1.12}
+.more-tips{margin-top:22px}
+
 /* help */
 .help{background:#efe9dc;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .danger{background:var(--ink);color:var(--paper);border-left:6px solid var(--coral);border-radius:0 12px 12px 0;padding:20px 22px;margin-bottom:28px}
@@ -283,6 +288,36 @@ html{scroll-padding-top:44px}
   </div>
 </section>
 
+<!-- The three newest posts go here, or one for each topic while there are only a few. -->
+<section class="block tips" id="tips">
+  <div class="wrap">
+    <div class="tag">// from the blog</div>
+    <h2>Latest tips</h2>
+    <p class="sub">One coping technique at a time, each a few minutes to read.</p>
+    <div class="parts">
+      <article class="part">
+        <div class="n">Stress &amp; anxiety</div>
+        <h3><a href="/blog/box-breathing/">Box breathing before a difficult client call</a></h3>
+        <p>A one-minute exercise for the moment before you unmute.</p>
+        <span class="go" aria-hidden="true">2 min read →</span>
+      </article>
+      <article class="part">
+        <div class="n">Burnout</div>
+        <h3><a href="/blog/burnout-go-bag/">Pack your burnout go-bag</a></h3>
+        <p>Ten minutes now, so there's something ready to help when you're running low.</p>
+        <span class="go" aria-hidden="true">2 min read →</span>
+      </article>
+      <article class="part">
+        <div class="n">Imposter syndrome</div>
+        <h3><a href="/blog/cookie-jar/">Start a cookie jar for your wins</a></h3>
+        <p>Collect the evidence now, so you have it ready when the doubt turns up.</p>
+        <span class="go" aria-hidden="true">2 min read →</span>
+      </article>
+    </div>
+    <p class="more-tips"><a class="all-src" href="/blog/">All tips →</a></p>
+  </div>
+</section>
+
 <section class="block help" id="help" aria-labelledby="help-h">
   <div class="wrap">
     <div class="tag">// break glass</div>
@@ -349,9 +384,9 @@ html{scroll-padding-top:44px}
       <p><a href="/about/" style="font-family:var(--mono);font-size:14px;font-weight:700;color:var(--teal)">More about who wrote this →</a></p>
     </div>
     <div class="updates">
-      <div class="tag">// coming soon</div>
-      <h3>Updates &amp; tools</h3>
-      <p>New tools, updates and the latest version of the guide will live here. Want to adapt or translate the guide for your team?</p>
+      <div class="tag">// work with me</div>
+      <h3>Adapt the guide</h3>
+      <p>Want to adapt or translate the guide for your team?</p>
       <a class="btn primary js-mail" style="margin-top:14px" href="/contact/">Email me</a>
       <p class="mailline" style="margin-top:12px;font-size:15px"><span class="js-addr" style="font-family:var(--mono);color:var(--amber)">hello [at] selfpwning [dot] com</span><br>or <a href="https://www.linkedin.com/in/sam-macdonald-66967642/" rel="noopener" style="color:var(--amber)">message me on LinkedIn</a></p>
     </div>
@@ -364,7 +399,7 @@ html{scroll-padding-top:44px}
     <div>
       <div class="tagline">Don't self pwn.<br><span>Patch. Rest. Repeat.</span></div>
       <p class="readon" style="margin-bottom:10px">Read online: <a href="/stress-and-anxiety/">Stress &amp; anxiety</a> · <a href="/burnout/">Burnout</a> · <a href="/imposter-syndrome/">Imposter syndrome</a></p>
-      <strong>Sam Macdonald</strong> · <a class="js-mail" href="/contact/">Email</a> · <a href="https://www.linkedin.com/in/sam-macdonald-66967642/" rel="noopener">LinkedIn</a> · <a href="/about/">About</a> · <a href="/contact/">Contact</a>
+      <strong>Sam Macdonald</strong> · <a class="js-mail" href="/contact/">Email</a> · <a href="https://www.linkedin.com/in/sam-macdonald-66967642/" rel="noopener">LinkedIn</a> · <a href="/about/">About</a> · <a href="/blog/">Blog</a> · <a href="/contact/">Contact</a>
     </div>
     <div class="fr">
       Self Pwning · Field Guide Vol. 01<br>
