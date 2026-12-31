@@ -166,6 +166,8 @@ def page(title, description, path, kind, data, body, script=""):
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/archivo-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/blog.css">
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/menu.js"></script>
 <script data-goatcounter="https://selfpwn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -237,8 +239,9 @@ def list_data(posts):
     ]
 
 
-def bar(href, label):
-    return f'<div class="bar"><div class="wrap"><a href="{href}" style="color:var(--sage);font-weight:400">← {label}</a><a href="/#help">Need help now?</a></div></div>'
+def bar(here):
+    """The same menu as every other page. Keep the links in step with index.html."""
+    return f'''<div class="bar"><div class="wrap"><a class="home" href="/">Self Pwning</a><button type="button" class="mb" aria-expanded="false" aria-controls="menu">Menu</button><nav class="menu" id="menu" aria-label="Main"><a href="/stress-and-anxiety/">Stress &amp; anxiety</a><a href="/burnout/">Burnout</a><a href="/imposter-syndrome/">Imposter syndrome</a><a href="/blog/" aria-current="{here}">Blog</a><a href="/about/">About</a></nav><a href="/#help">Need help now?</a></div></div>'''
 
 
 def card(p, level):
@@ -271,7 +274,7 @@ def post_body(p, posts):
     title = title.replace(mark, f"<span>{mark}{'.' if title.endswith(mark) else ''}</span>")
     by_slug = {q["slug"]: q for q in posts}
     related = "".join(card(by_slug[s.strip()], "h3") for s in p["related"].split(","))
-    return f"""{bar('/blog/', 'All posts')}
+    return f"""{bar('true')}
 <header class="hero"><div class="wrap">
   <p class="tag">// {esc(p['topic'])}</p>
   <h1>{keep(title)}</h1>
@@ -294,7 +297,7 @@ def list_body(posts):
     rest = [p for p in posts if p is not first]
     # One post from each topic near the top, so the list doesn't open with a single subject.
     rest.sort(key=lambda p: (sum(q["topic"] == p["topic"] for q in posts[: posts.index(p)]), int(p["order"])))
-    return f"""{bar('/', 'Self Pwning')}
+    return f"""{bar('page')}
 <header class="hero"><div class="wrap">
   <p class="tag">// Blog</p>
   <h1>Coping tips for <span>cyber security.</span></h1>
@@ -312,7 +315,7 @@ def list_body(posts):
 
 def preview(posts):
     """Every draft in one file. Blog links switch page, other links go to the live site."""
-    css = (ROOT / "assets/blog.css").read_text()
+    css = (ROOT / "assets/blog.css").read_text() + (ROOT / "assets/site.css").read_text()
     css = re.sub(
         r"url\((/?assets/fonts/[^)]+)\)",
         lambda m: "url(data:font/woff2;base64," + base64.b64encode((ROOT / m[1].lstrip("/")).read_bytes()).decode() + ")",
@@ -329,7 +332,7 @@ a.forEach(function(e){e.hidden=e.dataset.page!==h});scrollTo({top:0,behavior:"in
     return f"""<!doctype html>
 <html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Blog preview · Self Pwning</title><style>{css}[hidden]{{display:none!important}}</style></head><body>
-{out}{TIMER_JS}{script}</body></html>
+{out}{TIMER_JS}<script>{(ROOT / "assets/menu.js").read_text()}</script>{script}</body></html>
 """
 
 

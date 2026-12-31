@@ -24,6 +24,10 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#1b2230">
+<link rel="preload" href="/assets/fonts/archivo-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/jetbrains-mono-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Archivo;font-weight:500;font-display:swap;src:url(../assets/fonts/archivo-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:Archivo;font-weight:900;font-display:swap;src:url(../assets/fonts/archivo-latin-900-normal.woff2) format("woff2")}
@@ -35,8 +39,6 @@
 body{background:var(--ink);color:var(--paper);font-family:Serif4,Georgia,serif;font-size:18px;line-height:1.55;min-height:100vh}
 a{color:inherit}
 .wrap{max-width:720px;margin:0 auto;padding:0 24px}
-.bar{font-family:Mono;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey);padding:18px 0;display:flex;justify-content:space-between}
-.bar a{text-decoration:none}.bar a:last-child{color:var(--amber);font-weight:700}
 main{padding:48px 0 64px}
 .tag{font-family:Mono;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);font-weight:700}
 h1{font-family:Archivo;font-weight:900;text-transform:uppercase;font-size:clamp(44px,9vw,76px);line-height:.92;margin:10px 0 18px}
@@ -55,13 +57,15 @@ ul li::before{content:"›";position:absolute;left:4px;color:var(--amber);font-f
 .warn{margin-top:40px;border-left:6px solid var(--coral);background:#241d22;border-radius:0 12px 12px 0;padding:16px 20px;font-size:17px}
 .warn b{font-family:Archivo}
 .warn a{color:var(--amber)}
-footer{font-family:Mono;font-size:13px;color:var(--grey);padding:0 0 32px}
+@media (max-width:520px){.wrap{padding:0 16px}}
 </style>
+<link rel="stylesheet" href="/assets/site.css">
+<script defer src="/assets/menu.js"></script>
 <script data-goatcounter="https://selfpwn.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
+<div class="bar"><div class="wrap"><a class="home" href="/">Self Pwning</a><button type="button" class="mb" aria-expanded="false" aria-controls="menu">Menu</button><nav class="menu" id="menu" aria-label="Main"><a href="/stress-and-anxiety/">Stress &amp; anxiety</a><a href="/burnout/">Burnout</a><a href="/imposter-syndrome/">Imposter syndrome</a><a href="/blog/">Blog</a><a href="/about/">About</a></nav><a href="/#help">Need help now?</a></div></div>
 <div class="wrap">
-  <div class="bar"><a href="/">← Self Pwning</a><a href="/#help">Need help now? ↓</a></div>
   <main>
     <div class="tag">// Contact</div>
     <h1>Get in <span>touch.</span></h1>
@@ -80,8 +84,20 @@ footer{font-family:Mono;font-size:13px;color:var(--grey);padding:0 0 32px}
     <p class="alt">Prefer LinkedIn? <a href="https://www.linkedin.com/in/sam-macdonald-66967642/" rel="noopener">Message me there</a>.</p>
     <div class="warn"><b>This inbox isn't for emergencies.</b> I might not reply for a few days. If you're struggling right now, please use one of the <a href="/#help">helplines on the home page</a>, or call your local emergency number if you're in danger.</div>
   </main>
-  <footer>Self Pwning · Field Guide Vol. 01</footer>
 </div>
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <div class="tagline">Don't self pwn.<br><span>Patch. Rest. Repeat.</span></div>
+      <strong>Sam Macdonald</strong> · <a href="https://www.linkedin.com/in/sam-macdonald-66967642/" rel="noopener">LinkedIn</a> · <a href="/about/">About</a> · <a href="/blog/">Blog</a> · <a href="/contact/">Contact</a>
+    </div>
+    <div class="fr">
+      Self Pwning · Field Guide Vol. 01<br>
+      Licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license noopener">CC BY-NC-ND 4.0</a><br>
+      Not a substitute for professional help
+    </div>
+  </div>
+</footer>
 <script>
 (function(){var u="hello",d="selfpwning.com",a=u+"@"+d;
 document.getElementById("addr").textContent=a;
