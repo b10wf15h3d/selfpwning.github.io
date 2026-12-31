@@ -341,11 +341,11 @@ a.forEach(function(e){e.hidden=e.dataset.page!==h});scrollTo({top:0,behavior:"in
 
 def main():
     posts = load()
-    for item in [*pictures.GUIDE, *posts]:
+    for item in [pictures.BLOG, *pictures.GUIDE, *posts]:
         pictures.make(item)
     (ROOT / "blog").mkdir(exist_ok=True)
     (ROOT / "blog/index.html").write_text(
-        page(BLOG_TITLE, BLOG_TEXT, "/blog/", "website", list_data(posts), list_body(posts))
+        page(BLOG_TITLE, BLOG_TEXT, "/blog/", "website", list_data(posts), list_body(posts), image="assets/share/blog.jpg", alt=pictures.alt(pictures.BLOG))
     )
     for p in posts:
         folder = ROOT / "blog" / p["slug"]

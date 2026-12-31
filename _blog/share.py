@@ -1,7 +1,7 @@
 """Draw the pictures shown when a page is shared on LinkedIn, WhatsApp or Slack.
 
 build.py runs this. Blog posts use their own title, highlight, topic and summary.
-The three guide pages are listed below. An image is only redrawn when its words
+The blog list and the three guide pages are listed below. An image is only redrawn when its words
 or DESIGN change; the words are kept in the file's JPEG comment to tell.
 """
 import pathlib
@@ -11,6 +11,14 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = pathlib.Path(__file__).parent.parent
 OUT = ROOT / "assets/share"
 DESIGN = "1"  # raise this after changing the design, to redraw every image
+
+BLOG = {
+    "slug": "blog",
+    "topic": "Blog",
+    "title": "Coping tips for cyber security",
+    "highlight": "cyber security",
+    "summary": "One technique at a time, for stress, burnout and imposter syndrome.",
+}
 
 GUIDE = [
     {
