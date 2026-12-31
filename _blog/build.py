@@ -3,13 +3,14 @@
 Run from the repo root:  python3 _blog/build.py [preview.html]
 Needs:                   pip install markdown pillow
 
-Writes blog/index.html, blog/<slug>/index.html and the share images in
-assets/share (see share.py). With a file name, it also
+Writes blog/index.html, blog/<slug>/index.html, the blog's lines in sitemap.xml
+and the share images in assets/share (see share.py). With a file name, it also
 writes one self-contained page holding every post, for viewing offline.
 GitHub Pages ignores folders that start with an underscore.
 
-For a new post: add its markdown file, run this, then add the address to
-sitemap.xml and put the card on the homepage.
+For a new post: add its markdown file, run this, then put the card on the
+homepage. When you change a post, change its "updated" date too: the sitemap
+uses it to tell search engines the post is worth reading again.
 """
 import base64
 import datetime
@@ -339,6 +340,20 @@ a.forEach(function(e){e.hidden=e.dataset.page!==h});scrollTo({top:0,behavior:"in
 """
 
 
+def update_sitemap(posts):
+    """Rewrite the blog's lines in sitemap.xml. Every other page's line is left alone."""
+    path = ROOT / "sitemap.xml"
+    dates = {"": max(p["published"] for p in posts)} | {f"{p['slug']}/": p["updated"] for p in posts}
+    for date in dates.values():
+        datetime.date.fromisoformat(date)  # stop here if a date is mistyped
+    blog = [f"  <url><loc>{SITE}/blog/{page}</loc><lastmod>{date}</lastmod></url>\n" for page, date in dates.items()]
+    lines = path.read_text().splitlines(keepends=True)
+    old = [n for n, line in enumerate(lines) if f"<loc>{SITE}/blog/" in line]
+    kept = [line for n, line in enumerate(lines) if n not in old]
+    kept[old[0] : old[0]] = blog
+    path.write_text("".join(kept))
+
+
 def main():
     posts = load()
     for item in [pictures.BLOG, *pictures.GUIDE, *posts]:
@@ -353,6 +368,7 @@ def main():
         script = (TIMER_JS if "{{timer}}" in p["body"] else "") + SHARE_JS
         (folder / "index.html").write_text(page(p["seo_title"], p["description"], f"/blog/{p['slug']}/", "article", post_data(p), post_body(p, posts), script, f"assets/share/{p['slug']}.jpg", pictures.alt(p)))
         print(f"{p['slug']}: {p['minutes']} min")
+    update_sitemap(posts)
     if len(sys.argv) > 1:
         pathlib.Path(sys.argv[1]).write_text(preview(posts))
 
