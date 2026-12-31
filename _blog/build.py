@@ -1,9 +1,10 @@
 """Build the blog pages from the markdown files in this folder.
 
 Run from the repo root:  python3 _blog/build.py [preview.html]
-Needs:                   pip install markdown
+Needs:                   pip install markdown pillow
 
-Writes blog/index.html and blog/<slug>/index.html. With a file name, it also
+Writes blog/index.html, blog/<slug>/index.html and the share images in
+assets/share (see share.py). With a file name, it also
 writes one self-contained page holding every post, for viewing offline.
 GitHub Pages ignores folders that start with an underscore.
 
@@ -19,6 +20,8 @@ import re
 import sys
 
 import markdown
+
+import share as pictures
 
 HERE = pathlib.Path(__file__).parent
 ROOT = HERE.parent
@@ -131,7 +134,7 @@ def day(text):
     return f"{d.day} {d:%B %Y}"
 
 
-def page(title, description, path, kind, data, body, script=""):
+def page(title, description, path, kind, data, body, script="", image="assets/og.jpg", alt=IMAGE_ALT):
     url = SITE + path
     data = json.dumps({"@context": "https://schema.org", "@graph": data}, ensure_ascii=False).replace("</", "<\\/")
     title, description = esc(title), esc(description)
@@ -152,12 +155,12 @@ def page(title, description, path, kind, data, body, script=""):
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{SITE}/assets/og.jpg">
+<meta property="og:image" content="{SITE}/{image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="{IMAGE_ALT}">
+<meta property="og:image:alt" content="{esc(alt)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image:alt" content="{IMAGE_ALT}">
+<meta name="twitter:image:alt" content="{esc(alt)}">
 <meta name="theme-color" content="#1b2230">
 <script type="application/ld+json">{data}</script>
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -201,7 +204,7 @@ def post_data(p):
             "author": AUTHOR,
             "publisher": {"@id": f"{SITE}/#sam"},
             "isPartOf": {"@id": f"{SITE}/blog/#blog"},
-            "image": f"{SITE}/assets/og.jpg",
+            "image": f"{SITE}/assets/share/{p['slug']}.jpg",
             "datePublished": p["published"],
             "dateModified": p["updated"],
             "articleSection": p["topic"],
@@ -338,6 +341,8 @@ a.forEach(function(e){e.hidden=e.dataset.page!==h});scrollTo({top:0,behavior:"in
 
 def main():
     posts = load()
+    for item in [*pictures.GUIDE, *posts]:
+        pictures.make(item)
     (ROOT / "blog").mkdir(exist_ok=True)
     (ROOT / "blog/index.html").write_text(
         page(BLOG_TITLE, BLOG_TEXT, "/blog/", "website", list_data(posts), list_body(posts))
@@ -346,7 +351,7 @@ def main():
         folder = ROOT / "blog" / p["slug"]
         folder.mkdir(exist_ok=True)
         script = (TIMER_JS if "{{timer}}" in p["body"] else "") + SHARE_JS
-        (folder / "index.html").write_text(page(p["seo_title"], p["description"], f"/blog/{p['slug']}/", "article", post_data(p), post_body(p, posts), script))
+        (folder / "index.html").write_text(page(p["seo_title"], p["description"], f"/blog/{p['slug']}/", "article", post_data(p), post_body(p, posts), script, f"assets/share/{p['slug']}.jpg", pictures.alt(p)))
         print(f"{p['slug']}: {p['minutes']} min")
     if len(sys.argv) > 1:
         pathlib.Path(sys.argv[1]).write_text(preview(posts))
